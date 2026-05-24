@@ -1,0 +1,2012 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Unidades 10 a 17 — Derecho Civil y Comercial de la Nación · Cátedra B · 2026">
+<meta name="author" content="ReinarhiN">
+<title>Unidades 10–17 · Derecho Civil · Cátedra B · 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--g1:#C9A84C;--g2:#E8C97A;--g3:#8B6914;--n1:#04080F;--n2:#080F1E;--n3:#0D1626;--n4:#122040;--cream:#F5F0E8;--white:#FFFFFF;--muted:#7A8FAD;--border:rgba(201,168,76,.15);--border2:rgba(201,168,76,.38);--ff-serif:'Playfair Display',Georgia,serif;--ff-sans:'Inter',system-ui,sans-serif;--ff-mono:'JetBrains Mono',monospace;--ease:cubic-bezier(.4,0,.2,1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-sans);background:var(--n2);color:var(--cream);overflow-x:hidden;cursor:none;min-height:100vh}
+#cdot{position:fixed;top:0;left:0;width:8px;height:8px;background:var(--g1);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .18s,height .18s,background .18s,left .06s,top .06s;will-change:left,top}
+#cring{position:fixed;top:0;left:0;width:32px;height:32px;border:1.5px solid rgba(201,168,76,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .3s,height .3s,opacity .3s,left .06s,top .06s;will-change:left,top}
+body.on-link #cdot{width:16px;height:16px;background:var(--g2)}
+body.on-link #cring{width:44px;height:44px;opacity:.3}
+#pts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.p{position:absolute;border-radius:50%;background:var(--g1);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{opacity:0;transform:translateY(100vh) scale(0)}8%{opacity:.45}90%{opacity:.1}100%{opacity:0;transform:translateY(-8vh) scale(1.3)}}
+#pgbar{position:fixed;top:0;left:0;right:0;height:2px;z-index:600;background:linear-gradient(90deg,var(--g3),var(--g1),var(--g2));width:0;transition:width .1s linear}
+#topbar{position:fixed;top:0;left:0;right:0;z-index:400;display:flex;align-items:center;justify-content:space-between;padding:.85rem 2.5rem;background:transparent;border-bottom:1px solid transparent;transition:all .35s}
+#topbar.solid{background:rgba(4,8,15,.96);border-bottom-color:var(--border);backdrop-filter:blur(16px);padding:.65rem 2.5rem}
+.tb-logo{font-family:var(--ff-serif);font-size:.95rem;color:var(--g1);letter-spacing:.06em;white-space:nowrap}
+.tb-logo span{color:var(--muted);font-family:var(--ff-sans);font-size:.72rem;font-weight:300}
+.tb-right{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.tb-pill{cursor:none;background:transparent;border:1px solid var(--border);color:var(--muted);padding:.28rem .8rem;border-radius:999px;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;transition:all .25s;font-family:var(--ff-sans)}
+.tb-pill:hover,.tb-pill.cur{background:var(--g1);border-color:var(--g1);color:var(--n1);font-weight:600}
+@media(max-width:680px){#topbar{padding:.7rem 1rem}#topbar.solid{padding:.5rem 1rem}.tb-right{gap:.3rem}.tb-pill{padding:.22rem .55rem;font-size:.6rem}}
+#hero{position:relative;min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:8rem 1.5rem 4rem;background:radial-gradient(ellipse 80% 60% at 20% 60%,rgba(18,32,64,.9) 0%,transparent 65%),radial-gradient(ellipse 55% 45% at 85% 25%,rgba(26,45,82,.7) 0%,transparent 60%),var(--n1)}
+.hero-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(201,168,76,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.04) 1px,transparent 1px);background-size:60px 60px}
+.hero-glow{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);width:500px;height:500px;background:radial-gradient(circle,rgba(201,168,76,.07) 0%,transparent 70%);pointer-events:none;animation:glowP 5s ease-in-out infinite}
+@keyframes glowP{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--g1);color:var(--g1);font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;padding:.35rem 1.1rem;border-radius:2px;margin-bottom:1.6rem;opacity:0;animation:fadeUp .9s .1s forwards}
+.hero-eyebrow i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--g1);animation:blink 1.5s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.hero-title{font-family:var(--ff-serif);font-size:clamp(2rem,5.5vw,4.5rem);font-weight:900;line-height:1.08;color:var(--white);opacity:0;animation:fadeUp 1s .3s forwards}
+.hero-title em{color:var(--g1);font-style:italic;display:block}
+.hero-sub{font-family:var(--ff-serif);font-size:clamp(.9rem,2vw,1.25rem);font-weight:300;font-style:italic;color:var(--muted);margin-top:.9rem;opacity:0;animation:fadeUp 1s .55s forwards}
+.hero-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.4rem;opacity:0;animation:fadeUp 1s .75s forwards}
+.chip{background:rgba(201,168,76,.1);border:1px solid var(--border2);color:var(--g2);font-size:.68rem;letter-spacing:.07em;padding:.28rem .75rem;border-radius:999px}
+.stats-band{display:flex;flex-wrap:wrap;background:var(--n3);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.st{flex:1;min-width:110px;padding:1.4rem .8rem;text-align:center;border-right:1px solid var(--border);transition:background .25s}
+.st:last-child{border-right:none}
+.st:hover{background:rgba(201,168,76,.04)}
+.st-n{font-family:var(--ff-serif);font-size:1.9rem;font-weight:900;color:var(--g1);line-height:1}
+.st-l{font-size:.62rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:.28rem}
+#main-section{position:relative;z-index:1}
+.tabs-header{position:sticky;top:48px;z-index:300;background:rgba(4,8,15,.97);border-bottom:1px solid var(--border);backdrop-filter:blur(20px);overflow-x:auto;scrollbar-width:none}
+.tabs-header::-webkit-scrollbar{display:none}
+.tabs-row{display:flex;min-width:max-content;padding:0 1rem}
+.tab-btn{cursor:none;background:none;border:none;color:var(--muted);padding:.95rem 1.15rem;font-family:var(--ff-sans);font-size:.7rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;position:relative;transition:color .25s}
+.tab-btn::after{content:'';position:absolute;bottom:0;left:50%;right:50%;height:2px;background:var(--g1);transition:left .25s var(--ease),right .25s var(--ease)}
+.tab-btn:hover{color:var(--g2)}
+.tab-btn.active{color:var(--g1);font-weight:700}
+.tab-btn.active::after{left:1.15rem;right:1.15rem}
+.search-zone{max-width:600px;margin:2.2rem auto;padding:0 1.5rem;position:relative}
+.srch-wrap{position:relative}
+.srch-ico{position:absolute;left:1.1rem;top:50%;transform:translateY(-50%);color:var(--g1);font-size:.95rem;pointer-events:none}
+#srch{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:4px;padding:.82rem 2.5rem .82rem 2.8rem;color:var(--cream);font-family:var(--ff-sans);font-size:.86rem;outline:none;transition:border-color .25s,background .25s,box-shadow .25s}
+#srch:focus{border-color:var(--g1);background:rgba(201,168,76,.05);box-shadow:0 0 0 3px rgba(201,168,76,.1)}
+#srch::placeholder{color:var(--muted)}
+.srch-clear{position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--muted);cursor:none;font-size:.82rem;opacity:0;transition:opacity .2s}
+.srch-clear.show{opacity:1}
+#srch-info{text-align:center;font-size:.73rem;color:var(--muted);margin-top:.5rem;min-height:1rem}
+.unit-links{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin:1rem auto 1.7rem;max-width:1180px;padding:0 1.5rem}
+.unit-link{background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);color:var(--cream);padding:.7rem 1rem;border-radius:999px;font-family:var(--ff-sans);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;cursor:none;transition:all .22s}
+.unit-link:hover,.unit-link.active{background:rgba(201,168,76,.22);border-color:var(--g1);color:var(--g1)}
+.panel{display:none;animation:panelIn .4s var(--ease)}
+.panel.active{display:block}
+@keyframes panelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.panel-wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem 5rem}
+.unit-banner{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:2.4rem 0 1.4rem;border-bottom:1px solid var(--border);margin-bottom:2rem}
+.ub-num{font-family:var(--ff-serif);font-size:4.5rem;font-weight:900;color:var(--g1);opacity:.15;line-height:1;margin-bottom:-.4rem}
+.ub-title{font-family:var(--ff-serif);font-size:clamp(1.4rem,2.8vw,2.1rem);color:var(--white);font-weight:700}
+.ub-sub{font-size:.78rem;color:var(--muted);margin-top:.3rem;letter-spacing:.03em}
+.ub-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.7rem}
+.utag{background:rgba(201,168,76,.1);border:1px solid var(--border2);color:var(--g2);font-size:.6rem;padding:.18rem .5rem;border-radius:2px;letter-spacing:.04em}
+.ub-img{width:155px;height:105px;object-fit:cover;border-radius:4px;border:1px solid var(--border2);opacity:.65;flex-shrink:0}
+@media(max-width:600px){.ub-img{display:none}.ub-num{font-size:3rem}}
+.topic-acc{border:1px solid var(--border);border-radius:5px;overflow:hidden;margin-bottom:.85rem;transition:border-color .25s,box-shadow .25s}
+.topic-acc:hover{border-color:var(--border2)}
+.topic-acc.open{border-color:rgba(201,168,76,.38);box-shadow:0 4px 32px rgba(0,0,0,.32)}
+.acc-hdr{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.4rem;cursor:none;background:var(--n3);transition:background .22s;user-select:none}
+.acc-hdr:hover{background:var(--n4)}
+.acc-num{font-family:var(--ff-mono);font-size:.68rem;color:var(--g1);letter-spacing:.04em;min-width:3rem;flex-shrink:0}
+.acc-title{font-family:var(--ff-serif);font-size:.96rem;color:var(--white);font-weight:700;flex:1;line-height:1.3}
+.acc-toggle{cursor:none;flex-shrink:0;width:26px;height:26px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--g1);font-size:1.05rem;line-height:1;display:flex;align-items:center;justify-content:center;transition:all .25s}
+.acc-toggle:hover,.topic-acc.open .acc-toggle{background:var(--g1);color:var(--n1);border-color:var(--g1)}
+.topic-acc.open .acc-toggle{transform:rotate(45deg)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .55s var(--ease);background:rgba(255,255,255,.015)}
+.topic-acc.open .acc-body{max-height:8000px}
+.acc-inner{padding:1.5rem}
+.tc-body{font-size:.82rem;color:var(--muted);line-height:1.82}
+.tc-body strong{color:var(--cream)}
+.tc-body em{color:var(--g2);font-style:italic}
+.tc-body ul{list-style:none;margin:.6rem 0;display:flex;flex-direction:column;gap:.3rem}
+.tc-body ul li{padding-left:1.2rem;position:relative}
+.tc-body ul li::before{content:"\25B8";position:absolute;left:0;color:var(--g1);font-size:.68rem;top:.18rem}
+.tc-body ul ul{margin:.3rem 0 .3rem 1rem}
+.tc-body ul ul li::before{content:"\25E6";color:var(--g2)}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:.9rem;margin-top:1.1rem}
+.info-box{background:var(--n3);border:1px solid var(--border);border-radius:4px;padding:1rem;position:relative;overflow:hidden;transition:all .25s}
+.info-box::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:linear-gradient(to bottom,var(--g2),var(--g3));transition:height .3s}
+.info-box:hover{background:var(--n4);border-color:var(--border2)}
+.info-box:hover::before{height:100%}
+.ib-label{font-size:.6rem;color:var(--g1);letter-spacing:.17em;text-transform:uppercase;font-weight:700;margin-bottom:.38rem}
+.ib-text{font-size:.79rem;color:var(--muted);line-height:1.7}
+.ib-text strong{color:var(--cream)}
+.ex{margin-top:1.15rem;background:rgba(201,168,76,.07);border-left:3px solid var(--g1);border-radius:0 4px 4px 0;padding:.9rem 1.1rem}
+.ex-lbl{font-size:.58rem;color:var(--g1);letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:.35rem}
+.ex-txt{font-size:.8rem;color:var(--cream);line-height:1.68}
+.ex-txt strong{color:var(--g2)}
+.ltags{display:flex;flex-wrap:wrap;gap:.28rem;margin-top:.9rem}
+.ltag{background:rgba(201,168,76,.09);border:1px solid rgba(201,168,76,.24);color:var(--g2);font-size:.59rem;padding:.13rem .44rem;border-radius:2px;letter-spacing:.04em;font-family:var(--ff-mono)}
+.sub-div{font-family:var(--ff-serif);font-size:.86rem;color:var(--g1);border-bottom:1px solid var(--border);padding-bottom:.38rem;margin:1.7rem 0 1rem;letter-spacing:.04em}
+.highlight{background:var(--n4);border:1px solid var(--border2);border-radius:4px;padding:1.1rem 1.4rem;margin:1.1rem 0;font-family:var(--ff-serif);font-size:1rem;font-style:italic;color:var(--g2);position:relative}
+.highlight::before{content:'"\2019';position:absolute;top:-.35rem;left:.9rem;font-size:2.8rem;color:var(--g3);font-family:var(--ff-serif);line-height:1}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+footer{text-align:center;padding:3.5rem 2rem;background:var(--n1);border-top:1px solid var(--border);position:relative;z-index:1}
+.ft-logo{font-family:var(--ff-serif);font-size:1.3rem;color:var(--g1);margin-bottom:.4rem}
+.ft-copy{font-size:.78rem;color:var(--muted)}
+.ft-links{display:flex;justify-content:center;gap:1.4rem;margin:.9rem 0;flex-wrap:wrap}
+.ft-links a{color:var(--muted);text-decoration:none;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;transition:color .2s;cursor:none}
+.ft-links a:hover{color:var(--g1)}
+.ft-bar{width:38px;height:1px;background:linear-gradient(90deg,var(--g1),transparent);margin:.7rem auto}
+.ft-micro{font-size:.63rem;color:rgba(122,143,173,.3);margin-top:.7rem}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.info-grid{grid-template-columns:1fr}.acc-title{font-size:.84rem}.acc-inner{padding:1rem}}
+</style>
+</head>
+<body>
+<div id="cdot"></div>
+<div id="cring"></div>
+<div id="pts"></div>
+<div id="pgbar"></div>
+<nav id="topbar">
+  <div class="tb-logo">&#9878; Derecho Civil <span>&middot; C&aacute;tedra &ldquo;B&rdquo; &middot; Unidades 10&ndash;17</span></div>
+  <div class="tb-right">
+    <button class="tb-pill cur" id="tbp10" onclick="switchTab(10)">U.10</button>
+    <button class="tb-pill" id="tbp11" onclick="switchTab(11)">U.11</button>
+    <button class="tb-pill" id="tbp12" onclick="switchTab(12)">U.12</button>
+    <button class="tb-pill" id="tbp13" onclick="switchTab(13)">U.13</button>
+    <button class="tb-pill" id="tbp14" onclick="switchTab(14)">U.14</button>
+    <button class="tb-pill" id="tbp15" onclick="switchTab(15)">U.15</button>
+    <button class="tb-pill" id="tbp16" onclick="switchTab(16)">U.16</button>
+    <button class="tb-pill" id="tbp17" onclick="switchTab(17)">U.17</button>
+  </div>
+</nav>
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-eyebrow"><i></i>CCyCN &middot; Ley 26.994 &middot; Argentina 2026<i></i></div>
+  <h1 class="hero-title">Unidades 10 a 17<br><em>Derecho Civil y Comercial</em></h1>
+  <p class="hero-sub">Personas Jur&iacute;dicas &middot; Bienes &middot; Actos Jur&iacute;dicos &middot; Responsabilidad Civil &middot; Prescripci&oacute;n</p>
+  <div class="hero-chips">
+    <span class="chip">8 Unidades completas</span>
+    <span class="chip">50+ temas desarrollados</span>
+    <span class="chip">Ejemplos reales 2026</span>
+    <span class="chip">Arts. 141&ndash;2572 CCyCN</span>
+  </div>
+</section>
+<div class="stats-band rv">
+  <div class="st"><div class="st-n">8</div><div class="st-l">Unidades</div></div>
+  <div class="st"><div class="st-n">50+</div><div class="st-l">Temas</div></div>
+  <div class="st"><div class="st-n">120+</div><div class="st-l">Art&iacute;culos CCyCN</div></div>
+  <div class="st"><div class="st-n">30+</div><div class="st-l">Leyes especiales</div></div>
+  <div class="st"><div class="st-n">2026</div><div class="st-l">Actualizado</div></div>
+</div>
+<div id="main-section">
+<div class="tabs-header">
+  <div class="tabs-row">
+    <button class="tab-btn active" id="tab10" onclick="switchTab(10)">U.10 &middot; Personas Jur&iacute;dicas</button>
+    <button class="tab-btn" id="tab11" onclick="switchTab(11)">U.11 &middot; Asociaciones y Fundaciones</button>
+    <button class="tab-btn" id="tab12" onclick="switchTab(12)">U.12 &middot; Bienes y Cosas</button>
+    <button class="tab-btn" id="tab13" onclick="switchTab(13)">U.13 &middot; Hechos y Actos Jur&iacute;dicos</button>
+    <button class="tab-btn" id="tab14" onclick="switchTab(14)">U.14 &middot; Modalidades y Representaci&oacute;n</button>
+    <button class="tab-btn" id="tab15" onclick="switchTab(15)">U.15 &middot; Transmisi&oacute;n de Derechos</button>
+    <button class="tab-btn" id="tab16" onclick="switchTab(16)">U.16 &middot; Prescripci&oacute;n y Caducidad</button>
+    <button class="tab-btn" id="tab17" onclick="switchTab(17)">U.17 &middot; Responsabilidad Civil</button>
+  </div>
+</div>
+<div class="search-zone rv">
+  <div class="srch-wrap">
+    <span class="srch-ico">&#128269;</span>
+    <input id="srch" type="text" placeholder="Buscar tema, art&iacute;culo o concepto&hellip; (Esc = limpiar)" oninput="doSearch(this.value)" autocomplete="off">
+    <button class="srch-clear" id="srclear" onclick="clearSearch()">&#10005;</button>
+  </div>
+  <div id="srch-info"></div>
+</div>
+<div class="unit-links rv" aria-label="Acceso rápido a unidades">
+  <button class="unit-link active" id="ulp10" onclick="switchTab(10)">U.10</button>
+  <button class="unit-link" id="ulp11" onclick="switchTab(11)">U.11</button>
+  <button class="unit-link" id="ulp12" onclick="switchTab(12)">U.12</button>
+  <button class="unit-link" id="ulp13" onclick="switchTab(13)">U.13</button>
+  <button class="unit-link" id="ulp14" onclick="switchTab(14)">U.14</button>
+  <button class="unit-link" id="ulp15" onclick="switchTab(15)">U.15</button>
+  <button class="unit-link" id="ulp16" onclick="switchTab(16)">U.16</button>
+  <button class="unit-link" id="ulp17" onclick="switchTab(17)">U.17</button>
+</div>
+
+<!-- ═══════════════════════════════════════
+     PANEL 10 — UNIDAD 10: PERSONAS JURÍDICAS
+═══════════════════════════════════════ -->
+<div class="panel active" id="panel10">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">10</div>
+      <div class="ub-title">Personas Jurídicas</div>
+      <div class="ub-sub">Concepto · Clasificación · Atributos · Responsabilidad · Funcionamiento · Disolución</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo II</span>
+        <span class="utag">Arts. 141–167 CCyCN</span>
+        <span class="utag">Ley 19.550</span>
+        <span class="utag">Art. 1763 CCyCN</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&q=80" alt="Personas Jurídicas">
+  </div>
+
+  <!-- 10.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">10.1</div>
+      <div class="acc-title">Personas Jurídicas — Concepto, Antecedentes y Teorías sobre su Naturaleza</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Definición legal</strong> (art. 141 CCyCN): "Son personas jurídicas todos los entes a los cuales el ordenamiento jurídico les confiere aptitud para adquirir derechos y contraer obligaciones para el cumplimiento de su objeto y los fines de su creación."
+        <br><br>
+        <strong>Antecedentes históricos</strong>: el derecho romano ya reconocía al municipio y a las corporaciones como sujetos de derecho distintos de sus miembros (<em>universitas</em>). En el derecho medieval se desarrolló la noción de persona moral. La codificación moderna (s. XIX) la sistematizó.
+        <br><br>
+        <strong>Teorías sobre su naturaleza jurídica</strong>:
+        <ul>
+          <li><strong>Teoría de la ficción</strong> (Savigny): la persona jurídica es una ficción legal; solo las personas humanas son verdaderos sujetos de derecho. El Estado le atribuye artificialmente personalidad.</li>
+          <li><strong>Teorías negatorias de la personalidad</strong>: niegan que la persona jurídica sea un sujeto real; son solo técnicas de gestión de patrimonios colectivos (Ihering, Brinz).</li>
+          <li><strong>Teoría de la realidad</strong>: la persona jurídica es un ente real, con voluntad y existencia independiente de sus miembros (Gierke). Subyace en el CCyCN.</li>
+          <li><strong>Teoría de la institución</strong>: la persona jurídica es una institución organizada en torno a una idea-fuerza (Hauriou).</li>
+          <li><strong>Contenido ideológico y propiedad colectiva</strong>: la persona jurídica como instrumento de agrupación de capitales o de interés colectivo.</li>
+        </ul>
+        <br>
+        <strong>Libertad constitucional de asociarse</strong> (art. 14 CN): toda persona tiene derecho a asociarse con fines útiles. <strong>Dificultad de adoptar una teoría válida para todo país y toda época</strong>. El CCyCN adopta un método pragmático y funcional.
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Capacidad de la persona jurídica</div>
+          <div class="ib-text">Limitada por el <strong>principio de especialidad</strong>: solo puede ejercer los derechos necesarios para el cumplimiento de su objeto y fines. La ley y la naturaleza de las cosas también imponen límites (art. 141 in fine CCyCN).</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Método adoptado por el CCyCN</div>
+          <div class="ib-text">El CCyCN no adopta una teoría rígida. Reconoce la realidad funcional de la persona jurídica como ente con patrimonio, nombre, domicilio y voluntad propios, distinto de sus miembros, con responsabilidad separada.</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏢 Ejemplo real</div>
+        <div class="ex-txt">El <strong>Banco Nación</strong> es una persona jurídica pública (empresa del Estado). Si pierde un juicio, responde con su patrimonio propio — el Estado nacional no responde automáticamente por sus deudas. Este es el principio de <em>separación patrimonial</em> que toda persona jurídica genera, sea pública o privada.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 141 CCyCN</span><span class="ltag">Art. 14 CN</span><span class="ltag">Art. 150 CCyCN</span></div>
+    </div></div>
+  </div>
+
+  <!-- 10.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">10.2</div>
+      <div class="acc-title">Clasificación de las Personas Jurídicas — Públicas y Privadas</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Cinco tesis para clasificar</strong>: por su origen (¿la crea el Estado o los particulares?), por su fin (¿tiene fin de lucro o no?), por el régimen jurídico aplicable, por la fuente de sus fondos, o por su inscripción. El CCyCN adopta la distinción <strong>públicas / privadas</strong> como criterio rector (art. 145).
+        <br><br>
+        <strong>A) Personas jurídicas públicas</strong> (art. 146):
+        <ul>
+          <li>El Estado nacional, las Provincias, la CABA, los Municipios, los Entes autárquicos.</li>
+          <li>Los Estados extranjeros, los organismos internacionales (ONU, OEA, FMI).</li>
+          <li>La Iglesia Católica (reconocida históricamente; polémica con la libertad religiosa).</li>
+        </ul>
+        Ley aplicable (art. 147): su régimen jurídico es el derecho público; el CCyCN se aplica supletoriamente.
+        <br><br>
+        <strong>B) Personas jurídicas privadas</strong> (art. 148, inc. a-i):
+        <ul>
+          <li>Las <strong>sociedades</strong> (SA, SRL, SAS, etc.) — Ley General de Sociedades 19.550.</li>
+          <li>Las <strong>asociaciones civiles</strong> (art. 168 ss.).</li>
+          <li>Las <strong>simples asociaciones</strong> (art. 187 ss.).</li>
+          <li>Las <strong>fundaciones</strong> (art. 193 ss.).</li>
+          <li>Las <strong>iglesias, confesiones y comunidades religiosas</strong> (art. 148 inc. b).</li>
+          <li>Las <strong>mutuales y cooperativas</strong>.</li>
+          <li>El <strong>consorcio de propiedad horizontal</strong> (art. 2044).</li>
+          <li>Toda otra contemplada en disposiciones del CCyCN o en otras leyes, cuyo carácter se presume (art. 148 inc. i).</li>
+        </ul>
+        <br>
+        <strong>Carácter de la enumeración</strong> (art. 148): es enunciativa en las privadas — pueden crearse nuevas formas atípicas dentro de los límites legales. <strong>Autorización</strong>: algunas requieren autorización estatal para funcionar (asociaciones civiles, fundaciones); otras nacen con la mera inscripción registral (SA, SRL). <strong>Ilegitimidad y arbitrariedad</strong> en la denegación de autorización (art. 143). <strong>Personalidad diferenciada</strong> (art. 143): la persona jurídica tiene personalidad distinta de sus miembros. <strong>Inoponibilidad de la persona jurídica</strong> (art. 144): cuando es usada en fraude a la ley o para dañar a terceros, se puede "levantar el velo" y responsabilizar a sus integrantes. <strong>Personas jurídicas privadas constituidas fuera del país</strong> (art. 150, últ. párr.): se reconocen si cumplen los requisitos del lugar de constitución.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚖ Ejemplo real — Inoponibilidad (art. 144)</div>
+        <div class="ex-txt">Un empresario constituye 5 sociedades pantalla para esconder activos y evadir el pago de una deuda laboral. La jueza laboral aplica el art. 144 CCyCN ("levantamiento del velo societario"): las sociedades fueron usadas para perjudicar a los trabajadores. Declara inoponible la personalidad jurídica y condena al empresario persona humana con su patrimonio personal.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 143</span><span class="ltag">Art. 144</span><span class="ltag">Art. 145</span><span class="ltag">Art. 146</span><span class="ltag">Art. 147</span><span class="ltag">Art. 148</span><span class="ltag">Art. 150</span><span class="ltag">Ley 19.550</span></div>
+    </div></div>
+  </div>
+
+  <!-- 10.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">10.3</div>
+      <div class="acc-title">Atributos y Efectos de la Personalidad Jurídica</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Nombre</strong> (art. 151): toda persona jurídica debe tener un nombre. Debe incluir la forma jurídica si es una sociedad (ej: "García SA", "López SRL"). No puede coincidir con otro ya registrado. <strong>Domicilio y sede social</strong> (art. 152): el fijado en los estatutos. La <strong>sede</strong> es el lugar físico de administración. Notificaciones (art. 153): eficaces en la sede registrada. <strong>Remisión a la Unidad 7</strong> para el régimen general del domicilio.
+        <br><br>
+        <strong>Patrimonio</strong> (art. 154): toda persona jurídica debe tener un patrimonio. Es el conjunto de bienes afectados al cumplimiento de su objeto. No puede ser nulo al momento de la constitución. <strong>Duración</strong> (art. 155): puede ser limitada o ilimitada según el estatuto. <strong>Objeto</strong> (art. 156): debe ser preciso y determinado. <strong>La capacidad de derecho</strong>: limitada por el principio de especialidad — solo puede actuar dentro de su objeto. <strong>Límites impuestos por la ley y la naturaleza de las cosas</strong> (art. 141): no puede contraer matrimonio, no puede tener nombre de pila, etc.
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Nombre de la persona jurídica</div>
+          <div class="ib-text"><strong>Requisitos</strong>: único, que no induzca a error sobre su naturaleza, que incluya el tipo societario. "Coca-Cola de Argentina S.A." — el nombre identifica + el tipo (SA) informa sobre la estructura legal y responsabilidad de los socios.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Principio de especialidad</div>
+          <div class="ib-text">Una fundación creada para "proteger animales" no puede destinar su patrimonio a actividades inmobiliarias especulativas. Si lo hace, sus directivos responden personalmente y el acto puede ser nulo (art. 156 CCyCN).</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📋 Ejemplo real</div>
+        <div class="ex-txt">La empresa <strong>Aerolíneas Argentinas S.A.</strong> tiene como objeto "el transporte aéreo de pasajeros y cargas". Si sus directivos usaran fondos sociales para invertir en un emprendimiento inmobiliario, estarían actuando fuera del objeto — acto nulo por violación del principio de especialidad (art. 156 CCyCN) y responsabilidad personal de los administradores (art. 160).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 151</span><span class="ltag">Art. 152</span><span class="ltag">Art. 153</span><span class="ltag">Art. 154</span><span class="ltag">Art. 155</span><span class="ltag">Art. 156</span></div>
+    </div></div>
+  </div>
+
+  <!-- 10.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">10.4</div>
+      <div class="acc-title">Responsabilidad Contractual de la Persona Jurídica</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Principio</strong> (art. 358 CCyCN): la persona jurídica responde con su propio patrimonio por los contratos celebrados por sus representantes dentro del objeto social y con poder suficiente.
+        <br><br>
+        <strong>Requisitos para que responda la persona jurídica con su patrimonio</strong>:
+        <ul>
+          <li>Que el representante actúe dentro del objeto social.</li>
+          <li>Que tenga poder suficiente (representación orgánica o voluntaria).</li>
+          <li>Que el acto esté relacionado con la actividad de la persona jurídica.</li>
+        </ul>
+        <strong>Efectos</strong> (art. 359): el acto celebrado por el representante obliga a la persona jurídica como si lo hubiera celebrado ella misma. <strong>Extensión</strong> (art. 360): también la obliga en lo que sea consecuencia necesaria del acto. <strong>Limitaciones</strong> (art. 361): el representante no puede actuar en conflicto de intereses con la persona jurídica. <strong>Representación voluntaria</strong> (arts. 362 y ss.): además de la representación orgánica (el presidente del directorio, el gerente), puede haber apoderados.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏦 Ejemplo real</div>
+        <div class="ex-txt">El gerente general de una SRL firma un contrato de alquiler de oficinas. La SRL responde por ese contrato aunque el gerente haya excedido levemente las instrucciones internas — siempre que el tercero haya confiado razonablemente en su poder de representación (apariencia de representación, art. 367 CCyCN). La SRL no puede oponer al tercero de buena fe sus limitaciones internas no registradas.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 358</span><span class="ltag">Art. 359</span><span class="ltag">Art. 360</span><span class="ltag">Art. 361</span><span class="ltag">Art. 362</span><span class="ltag">Art. 367</span></div>
+    </div></div>
+  </div>
+
+  <!-- 10.5 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">10.5</div>
+      <div class="acc-title">Responsabilidad Extracontractual — Inaplicabilidad y Responsabilidad del Estado</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 1763 CCyCN</strong>: "La persona jurídica responde por los daños que causen quienes las dirigen o administran en ejercicio o con ocasión de sus funciones." Régimen aplicable: arts. 1763-1765.
+        <br><br>
+        <strong>Inaplicabilidad de la norma a la responsabilidad del Estado</strong> (art. 1764): las disposiciones del CCyCN no son aplicables a la responsabilidad del Estado de manera directa — se rige por la Ley 26.944 (Responsabilidad del Estado, 2014) y las normas de derecho administrativo. El CCyCN se aplica supletoriamente.
+        <br><br>
+        <strong>Responsabilidad por el hecho de terceros</strong>: la persona jurídica responde por los daños causados por sus dependientes en ejercicio de sus funciones (art. 1753). <strong>Responsabilidad derivada de la intervención de cosas</strong> (arts. 1757-1758) y de ciertas actividades riesgosas (art. 1757). <strong>Sujetos responsables</strong>: persona jurídica como dueña o guardiana (art. 1758).
+        <br><br>
+        <strong>Responsabilidad de los administradores</strong> (art. 160): los administradores responden en forma ilimitada y solidaria frente a la persona jurídica, los miembros y los terceros, por los daños causados por su culpa en el ejercicio o con ocasión de sus funciones.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🚗 Ejemplo real</div>
+        <div class="ex-txt">Un empleado de una empresa de correos atropella a un peatón mientras hace un reparto con el vehículo de la empresa. La empresa responde solidariamente con el empleado (art. 1753 CCyCN — responsabilidad del principal por el hecho del dependiente). La víctima puede demandar a ambos. La empresa luego puede repetir contra el empleado si actuó con culpa grave.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 1753</span><span class="ltag">Art. 1757</span><span class="ltag">Art. 1758</span><span class="ltag">Art. 1763</span><span class="ltag">Art. 1764</span><span class="ltag">Art. 1765</span><span class="ltag">Art. 160</span><span class="ltag">Ley 26.944</span></div>
+    </div></div>
+  </div>
+
+  <!-- 10.6 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">10.6</div>
+      <div class="acc-title">Funcionamiento — Gobierno, Administración y Fiscalización</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Modificación del estatuto</strong> (art. 157): procedimiento y requisitos. <strong>Gobierno, administración y fiscalización</strong> (art. 158): toda persona jurídica debe tener un órgano de gobierno (que expresa la voluntad colectiva), uno de administración (que ejecuta) y, si la ley lo exige, uno de fiscalización. <strong>Deber de lealtad y diligencia</strong>: los administradores deben actuar con lealtad a la persona jurídica y con la diligencia de un buen hombre de negocios (art. 159). <strong>Interés contrario</strong> (art. 159): el administrador con interés contrario al de la persona jurídica debe abstenerse y comunicarlo. <strong>Responsabilidad de los administradores</strong> (art. 160). <strong>Obstáculos que impidan adoptar decisiones</strong> (art. 161): el juez puede resolver.
+        <br><br>
+        <strong>Transformación, fusión y escisión</strong> (art. 162): la persona jurídica puede transformarse, fusionarse con otra o escindirse, según la ley especial. En las sociedades, se rige por los arts. 74-88 y 88 LGS (Ley 19.550).
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏛 Ejemplo real — Fusión</div>
+        <div class="ex-txt">En 2021, <strong>Fiat Chrysler Automobiles</strong> y <strong>PSA Group</strong> se fusionaron para crear <strong>Stellantis</strong>. En Argentina, la filial argentina de FCA se fusionó con la de PSA. La fusión requirió: acuerdo de los órganos de gobierno de ambas, publicación en el Boletín Oficial, plazo de 3 meses para que los acreedores se opongan, e inscripción en el Registro Público de Comercio (arts. 82-87 LGS).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 157</span><span class="ltag">Art. 158</span><span class="ltag">Art. 159</span><span class="ltag">Art. 160</span><span class="ltag">Art. 161</span><span class="ltag">Art. 162</span><span class="ltag">Ley 19.550 arts. 74-88</span></div>
+    </div></div>
+  </div>
+
+  <!-- 10.7 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">10.7</div>
+      <div class="acc-title">Disolución, Liquidación y Responsabilidades</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>A) Disolución</strong> (art. 163): causales: vencimiento del plazo, cumplimiento del objeto, imposibilidad de cumplirlo, resolución firme que lo ordene, declaración de quiebra, fusión o escisión (como paso previo), reducción a uno del número de miembros (salvo que la ley permita unipersonalidad), sanción firme de cancelación de la autorización estatal (para personas jurídicas que la requieren), decisión de los miembros.
+        <br><br>
+        <strong>Revocación de la autorización estatal</strong> (art. 164): causales y efectos. <strong>Prórroga</strong> (art. 165): puede prorrogarse antes del vencimiento del plazo, con los requisitos del estatuto. <strong>Reconducción</strong> (art. 166): concepto y efectos — permite reactivar una persona jurídica en proceso de disolución.
+        <br><br>
+        <strong>B) Liquidación y responsabilidades</strong> (art. 167): durante la liquidación, la persona jurídica subsiste solo para ese fin. El liquidador representa a la persona jurídica. Pasos: inventario, pago de deudas, distribución del remanente entre los miembros. Responsabilidad de los liquidadores.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📉 Ejemplo real</div>
+        <div class="ex-txt"><strong>Lapa S.A.</strong> (la aerolínea) fue declarada en quiebra en 2001. La quiebra es causal de disolución (art. 163 inc. f CCyCN). Se inicia la liquidación: el síndico inventaría los activos (aviones, rutas), paga a los acreedores laborales primero (privilegio especial), luego a los quirografarios. Si sobra algo, va a los accionistas. Si no alcanza, los accionistas de una SA no responden con su patrimonio personal — responsabilidad limitada.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 163</span><span class="ltag">Art. 164</span><span class="ltag">Art. 165</span><span class="ltag">Art. 166</span><span class="ltag">Art. 167</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel10 -->
+
+<!-- ═══════════════════════════════════════
+     PANEL 11 — UNIDAD 11: ASOCIACIONES, SIMPLES ASOCIACIONES Y FUNDACIONES
+═══════════════════════════════════════ -->
+<div class="panel" id="panel11">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">11</div>
+      <div class="ub-title">Personas Jurídicas Privadas: Asociaciones, Simples Asociaciones y Fundaciones</div>
+      <div class="ub-sub">Asociaciones Civiles · Simples Asociaciones · Fundaciones · Método del CCyCN</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo II</span>
+        <span class="utag">Arts. 168–224 CCyCN</span>
+        <span class="utag">Ley 19.550</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&q=80" alt="Asociaciones y Fundaciones">
+  </div>
+
+  <!-- 11.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">11.1</div>
+      <div class="acc-title">Método del CCyCN para Personas Jurídicas Privadas</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        El CCyCN regula en el Libro Primero, Título II, Capítulo 2, las personas jurídicas privadas. El <strong>método</strong> adoptado es: primero establece disposiciones generales (arts. 141-167), luego regula las formas específicas: asociaciones civiles (arts. 168-186), simples asociaciones (arts. 187-192), fundaciones (arts. 193-224). Las <strong>sociedades</strong> se rigen principalmente por la Ley General de Sociedades (LGS, Ley 19.550), con remisión al CCyCN para lo no previsto.
+        <br><br>
+        <strong>Diferencias fundamentales</strong>:
+        <ul>
+          <li><strong>Asociación civil</strong>: agrupa personas para fines no lucrativos con estructura democrática. Requiere autorización estatal.</li>
+          <li><strong>Simple asociación</strong>: agrupación informal; no requiere autorización; responsabilidad de los miembros.</li>
+          <li><strong>Fundación</strong>: patrimonio afectado a un fin altruista por voluntad del fundador. Requiere autorización. No tiene miembros sino beneficiarios.</li>
+          <li><strong>Sociedad</strong> (LGS): fin de lucro que se distribuye entre los socios.</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📊 Comparación real</div>
+        <div class="ex-txt"><strong>Club Atlético River Plate</strong>: asociación civil sin fin de lucro (art. 168 CCyCN) — sus socios no cobran dividendos; los superávits se reinvierten en la institución. <strong>Fundación Huésped</strong>: fundación — patrimonio aportado por donantes, gestionado por un consejo, para investigación de VIH/SIDA. <strong>Boca Juniors S.A.D.</strong>: si se convirtiera en sociedad anónima deportiva, sería persona jurídica con fin de lucro — los accionistas recibirían dividendos.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Arts. 141–167 CCyCN</span><span class="ltag">Arts. 168–224 CCyCN</span><span class="ltag">Ley 19.550</span></div>
+    </div></div>
+  </div>
+
+  <!-- 11.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">11.2</div>
+      <div class="acc-title">Las Asociaciones Civiles — Régimen Completo</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Objeto</strong> (art. 168): fin de bien común, no lucrativo. El objeto debe ser lícito. No puede perseguir el lucro de sus miembros o de terceros. <strong>Forma y contenido del acto constitutivo</strong> (art. 169): debe ser redactado por escritura pública o instrumento privado con firma certificada. <strong>Naturaleza jurídica</strong> (art. 169): la asociación civil adquiere personalidad jurídica desde su autorización. <strong>Carácter y contenido del estatuto</strong> (art. 170): nombre, objeto, domicilio, patrimonio inicial, plazos, órganos de gobierno y administración, derechos y obligaciones de los asociados, etc.
+        <br><br>
+        <strong>Autorización</strong> como acto estatal constitutivo o declaratorio (art. 142): el Estado no crea la asociación, sino que reconoce su existencia (teoría declarativa). <strong>Órgano otorgante</strong>: Inspección General de Justicia (CABA), Dirección de Personas Jurídicas (provincias). <strong>Facultades regladas y discrecionales</strong>: la autoridad no puede negar caprichosamente la autorización (art. 143 CCyCN: "la resolución que deniega la autorización debe ser fundada"). <strong>Ilegitimidad y arbitrariedad</strong> (art. 224): recurso judicial contra la denegatoria.
+        <br><br>
+        <strong>Administradores</strong> (art. 171): designación, cesación. <strong>Extinción de la responsabilidad</strong> (art. 177). <strong>Fiscalización e integrantes del órgano de fiscalización</strong> (art. 176).
+        <br><br>
+        <strong>Control estatal</strong> (art. 174). <strong>Derechos y deberes de los asociados</strong> (art. 175): participar en la vida institucional. <strong>Participación en los actos de gobierno</strong> (art. 175). <strong>Participación en las asambleas</strong> (art. 178). <strong>Renuncia</strong> (art. 179). <strong>Exclusión</strong> (art. 180): solo por causas graves; procedimiento con garantías. <strong>Intransmisibilidad de la calidad de asociado</strong> (art. 182). <strong>Normas supletorias sobre el funcionamiento</strong> (art. 183): asambleas ordinarias y extraordinarias; orden del día; quórum; mayorías (simple, absoluta y especial); mociones; deliberación y votación; publicidad; impugnación de las resoluciones (art. 186).
+        <br><br>
+        <strong>Disolución</strong> (art. 183, remisión al art. 163). <strong>Recurso judicial contra el retiro de la autorización</strong>. <strong>Posibilidad de seguir existiendo como simple asociación</strong>: controversia. <strong>Liquidador</strong> (art. 184). Procedimiento de liquidación y destino de los bienes (art. 185): los bienes remanentes no pueden distribuirse entre los asociados — deben destinarse a otra entidad de bien común. <strong>Comparación con las fundaciones</strong> (art. 217).
+        <br><br>
+        <strong>Órgano disciplinario</strong>: es esencial en las asociaciones civiles. Sus fines. El <strong>poder disciplinario</strong> y las <strong>garantías constitucionales del debido proceso</strong> (derecho de defensa, presunción de inocencia, imputación, carga de la prueba, descargo, resolución y notificación). La sanción: legalidad y razonabilidad. Posibilidad de agotar la vía asociacional y de concurrir ante la justicia.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚽ Ejemplo real — Exclusión de asociado</div>
+        <div class="ex-txt">Un socio de un club de fútbol es sancionado con expulsión por incidentes en la cancha. Para que la exclusión sea válida (art. 180 CCyCN): 1) debe estar prevista en el estatuto; 2) el socio debe ser notificado de los cargos; 3) tiene derecho a ser oído (descargo); 4) la decisión debe ser fundada. Si se vulnera el debido proceso, el socio puede impugnar judicialmente la exclusión, aunque el tribunal revisará solo la legalidad del procedimiento, no el mérito deportivo.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 168</span><span class="ltag">Art. 169</span><span class="ltag">Art. 170</span><span class="ltag">Art. 171</span><span class="ltag">Art. 174</span><span class="ltag">Art. 175</span><span class="ltag">Art. 176</span><span class="ltag">Art. 177</span><span class="ltag">Art. 178</span><span class="ltag">Art. 179</span><span class="ltag">Art. 180</span><span class="ltag">Art. 182</span><span class="ltag">Art. 183</span><span class="ltag">Art. 184</span><span class="ltag">Art. 185</span><span class="ltag">Art. 186</span></div>
+    </div></div>
+  </div>
+
+  <!-- 11.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">11.3</div>
+      <div class="acc-title">Asociaciones Civiles bajo Forma de Sociedades — El Lucro como Elemento</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Método del CCyCN</strong>: el art. 3 de la LGS admite que una asociación civil pueda adoptar la forma de una sociedad. <strong>Análisis del art. 3 LGS</strong>: las asociaciones, cualquiera sea su objeto, pueden adoptar la forma y organizarse como sociedad. <strong>Breve noción</strong> sobre su existencia y funcionamiento: el lucro como obtención de ganancias y como reparto de dividendos. La diferencia con la asociación civil radica en si las ganancias se distribuyen entre los miembros (lucro de los socios) o se reinvierten en el objeto institucional.
+        <br><br>
+        <strong>Tipos de lucro</strong>: lucro objetivo (la actividad genera ganancias) vs. lucro subjetivo (esas ganancias se reparten entre los socios). Las asociaciones civiles pueden tener actividades lucrativas (cobrar cuotas, vender productos) pero <em>no pueden repartir las ganancias entre sus asociados</em> — deben reinvertirlas en el objeto.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🎯 Ejemplo real</div>
+        <div class="ex-txt">El <strong>Colegio de Abogados de la Ciudad de Buenos Aires</strong> es una asociación civil que cobra aranceles (actividad lucrativa objetiva), pero no distribuye dividendos entre sus miembros — reinvierte en capacitación, biblioteca y servicios para los abogados. Si distribuyera utilidades entre sus socios, dejaría de ser asociación civil y debería transformarse en sociedad (art. 162 CCyCN).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 3 LGS</span><span class="ltag">Art. 168 CCyCN</span><span class="ltag">Art. 162 CCyCN</span></div>
+    </div></div>
+  </div>
+
+  <!-- 11.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">11.4</div>
+      <div class="acc-title">Las Simples Asociaciones</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Forma del acto constitutivo</strong> (art. 187): instrumento público o privado con firma certificada. No requieren autorización estatal para funcionar. <strong>Ley aplicable</strong> (art. 188): se aplican las normas de la asociación civil en lo pertinente. <strong>Reenvío</strong> (art. 188). <strong>Prescindencia del órgano de fiscalización</strong> (art. 190): no es obligatorio, salvo que el estatuto lo prevea o que superen cierto número de asociados. <strong>Insolvencia</strong> (art. 191): si los bienes de la simple asociación no alcanzan para cubrir las deudas, responden subsidiariamente los administradores y quienes actuaron en nombre de la simple asociación. <strong>Comienzo de su existencia</strong> (art. 189): desde la fecha del acto constitutivo. <strong>Responsabilidad de los miembros</strong> (art. 192): si se acredita que la simple asociación no tiene bienes suficientes, los miembros responden solidariamente. <strong>Ventajas y desventajas</strong> respecto de la asociación civil: menor formalismo, pero mayor riesgo de responsabilidad personal. Razones por las que una simple asociación no puede o no quiere convertirse en asociación civil.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🤝 Ejemplo real</div>
+        <div class="ex-txt">Un grupo de vecinos de un barrio forma una "Asociación de Vecinos de Villa del Parque" para mejorar el barrio. No obtienen autorización de la IGJ (no la necesitan como simple asociación). Organizan actividades, recaudan cuotas. Si contraen una deuda (contratan un servicio y no pagan), los organizadores responden subsidiariamente con su patrimonio personal (art. 192 CCyCN) — riesgo mayor que en una asociación civil autorizada.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 187</span><span class="ltag">Art. 188</span><span class="ltag">Art. 189</span><span class="ltag">Art. 190</span><span class="ltag">Art. 191</span><span class="ltag">Art. 192</span></div>
+    </div></div>
+  </div>
+
+  <!-- 11.5 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">11.5</div>
+      <div class="acc-title">La Fundación — Régimen Completo</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Método del CCyCN</strong>: arts. 193-224. <strong>Concepto</strong> (art. 193): persona jurídica privada que se constituye con una finalidad de bien común, sin propósito de lucro, mediante el aporte patrimonial de una o más personas. <strong>Objeto</strong>: bien común, altruista, que no puede ser modificado al arbitrio del fundador una vez constituida. <strong>Modo de constitución</strong> (art. 194): acto entre vivos o disposición testamentaria.
+        <br><br>
+        <strong>Patrimonio inicial</strong> (art. 194): debe ser suficiente para cumplir el objeto. La autoridad de contralor puede rechazar la constitución si el patrimonio es insuficiente. <strong>Acto constitutivo y estatuto</strong> (art. 195): nombre, domicilio, objeto, patrimonio inicial, aportes comprometidos, plazo, organización del Consejo de Administración. <strong>Aportes</strong> (art. 196): bienes o derechos susceptibles de apreciación económica. <strong>Promesas de donación</strong> (art. 197): las promesas de donación hechas al fundador son irrevocables una vez aceptadas.
+        <br><br>
+        <strong>Cumplimiento de las promesas de donación</strong> (art. 198). <strong>Planes de acción</strong> (art. 199): deben presentarse ante la autoridad de contralor. <strong>Responsabilidad de los fundadores y cumplimiento de las promesas</strong> (art. 198). <strong>Actuación durante la etapa de gestación</strong> (art. 200): los fundadores actúan en nombre de la fundación en formación; los actos necesarios para la constitución los obliga a la fundación una vez autorizada.
+        <br><br>
+        <strong>Gobierno y administración</strong>: Consejo de Administración (art. 201). <strong>Derecho de los fundadores</strong> (art. 202). <strong>Designación de los consejeros</strong> (art. 203). <strong>Carácter de los consejeros</strong> (art. 204). <strong>Comité ejecutivo</strong> (art. 205): puede delegarse la gestión ordinaria. <strong>Carácter honorario del cargo</strong> (art. 206): los consejeros no perciben remuneración por su función en el Consejo; sí pueden por otras tareas. <strong>Remoción</strong> (art. 207). <strong>Reuniones, convocatorias, mayorías, decisiones y actas</strong> (art. 207). <strong>Quórum especial</strong> (art. 208).
+        <br><br>
+        <strong>Derechos y obligaciones de los miembros del Consejo de Administración</strong> (art. 209). <strong>Acefalia del consejo</strong> (art. 210). <strong>Derechos y obligaciones de los integrantes del Consejo de Administración</strong> (art. 210). <strong>Contrato con el fundador o sus herederos</strong> (art. 211). <strong>Información y deber de información</strong> (art. 211). <strong>Mayoría necesaria</strong> (art. 212). <strong>Destino de los ingresos</strong> (art. 213). <strong>Reforma del estatuto y disolución</strong> (art. 214 — solo con autorización de la autoridad de contralor; el fundador no puede modificarlo unilateralmente una vez constituida). <strong>Colaboración de las reparticiones oficiales</strong> (art. 215). <strong>Cambio de objeto</strong> (art. 216). <strong>Destino de los bienes en la liquidación</strong> (art. 217): deben destinarse a otra entidad de bien común — nunca a los consejeros ni a los herederos del fundador. <strong>Intervención del Ministerio Público</strong> (art. 218). <strong>Facultades del juez</strong> (art. 219). <strong>Otras facultades</strong> (art. 222). <strong>Autoridad de contralor</strong> (art. 220): IGJ o sus equivalentes provinciales. <strong>Facultades del juez</strong> (art. 220). <strong>Instrucciones</strong> (art. 221). <strong>Recursos</strong> (art. 224).
+        <br><br>
+        <strong>Cambio de objeto, fusión y coordinación de actividades</strong> (art. 223): cuando el objeto se torna imposible, la autoridad puede cambiarlo. Fusión con otra fundación. Coordinación de actividades.
+        <br><br>
+        <strong>Análisis de siete notas comparativas (diferencias) entre asociación y fundación; y entre una asociación civil y una simple asociación</strong> (art. 186 in fine):
+        <ul>
+          <li>La fundación <strong>no tiene miembros</strong>; la asociación civil sí.</li>
+          <li>En la fundación, la <strong>voluntad del fundador</strong> es la ley originaria; en la asociación, la voluntad colectiva de los asociados.</li>
+          <li>La fundación tiene <strong>beneficiarios externos</strong>; la asociación sirve a sus propios miembros.</li>
+          <li>La fundación requiere autorización <strong>siempre</strong>; la simple asociación no.</li>
+          <li>En la fundación, los bienes remanentes nunca vuelven al fundador; en la asociación, tampoco a los socios.</li>
+          <li>El Consejo de Administración de la fundación no responde ante miembros (no los hay); responde ante el Estado y los beneficiarios.</li>
+          <li>La simple asociación puede prescindir del órgano de fiscalización; la fundación, no.</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏛 Ejemplo real</div>
+        <div class="ex-txt"><strong>Fundación NOSar</strong> (no sucumbir ante la realidad): fundada por Marcos Bulgheroni para combatir la pobreza. Tiene un patrimonio inicial de millones de dólares, un Consejo de Administración honorario, y sus recursos se destinan exclusivamente al objeto. Si Bulgheroni fallece, sus herederos no pueden reclamar el patrimonio de la fundación — está afectado irrevocablemente al fin de bien común (art. 217 CCyCN). Ese es el rasgo esencial que distingue la fundación de un patrimonio familiar.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Arts. 193–224 CCyCN</span><span class="ltag">Art. 217</span><span class="ltag">Art. 220</span><span class="ltag">Art. 224</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel11 -->
+
+<!-- ═══════════════════════════════════════
+     PANEL 12 — UNIDAD 12: OBJETO DE LA RELACIÓN JURÍDICA — BIENES Y COSAS
+═══════════════════════════════════════ -->
+<div class="panel" id="panel12">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">12</div>
+      <div class="ub-title">Objeto de la Relación Jurídica — Bienes y Cosas</div>
+      <div class="ub-sub">Bienes · Cosas · Clasificación · Propiedad Indígena · Bienes Colectivos · Patrimonio</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo III</span>
+        <span class="utag">Arts. 15–26 CCyCN</span>
+        <span class="utag">Arts. 225–256 CCyCN</span>
+        <span class="utag">Art. 75 inc. 17 CN</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80" alt="Bienes y Propiedad">
+  </div>
+
+  <!-- 12.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">12.1</div>
+      <div class="acc-title">Bienes y Cosas — Concepto y Distinción</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 15 CCyCN</strong>: "Las personas son titulares de los derechos individuales sobre los bienes que integran su patrimonio conforme con lo que se establece en este Código."
+        <br><br>
+        <strong>Bienes</strong> (art. 16): los objetos materiales e inmateriales susceptibles de tener un valor económico. Comprenden: a) <em>cosas</em> (objetos materiales susceptibles de apreciación económica); b) los <em>derechos</em> sobre bienes inmateriales (créditos, derechos reales, propiedad intelectual).
+        <br><br>
+        <strong>Cosas</strong> (art. 16 in fine): son los objetos <em>materiales</em> susceptibles de valor económico. Solo los objetos materiales son "cosas" en sentido técnico. Los objetos inmateriales son "bienes" pero no "cosas". Ejemplo: un libro (cosa) vs. los derechos de autor sobre ese libro (bien inmaterial).
+        <br><br>
+        <strong>Relación entre los conceptos</strong>:
+        <ul>
+          <li>Toda cosa es un bien (tiene valor económico).</li>
+          <li>No todo bien es una cosa (los derechos intelectuales son bienes pero no cosas).</li>
+          <li>El patrimonio = bienes (cosas + derechos) − pasivo.</li>
+        </ul>
+        <br>
+        <strong>Energía y fuerzas naturales</strong> (art. 16, últ. párr.): las fuerzas naturales susceptibles de apropiación (electricidad, energía solar, eólica) se consideran cosas a los efectos de este Código.
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Cosa — objeto material</div>
+          <div class="ib-text">Un automóvil, un inmueble, una mesa, el ganado, los alimentos. Todos son objetos materiales con valor económico = cosas (art. 16 CCyCN). Pueden ser objeto de derechos reales (propiedad, usufructo, prenda, hipoteca).</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Bien inmaterial</div>
+          <div class="ib-text">Una marca comercial, un crédito bancario, los derechos de autor sobre una novela, una patente de invención. Tienen valor económico pero no son objetos materiales → bienes inmateriales. No pueden ser objeto de derechos reales pero sí de otros derechos.</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">💡 Ejemplo real</div>
+        <div class="ex-txt">EDESUR vende <strong>energía eléctrica</strong>. La electricidad no es un objeto material tangible en el sentido clásico, pero el art. 16 CCyCN la asimila a las cosas a los efectos jurídicos. Por eso el robo de energía eléctrica es delito de hurto (art. 162 CP), no un simple daño patrimonial: se "sustrae" una cosa (la energía) aunque no sea tangible.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 15 CCyCN</span><span class="ltag">Art. 16 CCyCN</span></div>
+    </div></div>
+  </div>
+
+  <!-- 12.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">12.2</div>
+      <div class="acc-title">Clasificación de las Cosas — Inmuebles y Muebles</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>A) Cosas inmuebles</strong> (art. 225): las que no pueden transportarse de un lugar a otro.
+        <ul>
+          <li><strong>Por su naturaleza</strong> (art. 225): el suelo, sus capas interiores, todo lo que está incorporado al suelo de manera orgánica, las construcciones adheridas al suelo de manera perdurable.</li>
+          <li><strong>Por accesión física</strong> (art. 226): las cosas muebles que se encuentran inmovilizadas por su adhesión física al suelo, con carácter perdurable. Ej: los cimientos, las tuberías de agua empotradas.</li>
+          <li><strong>Por accesión moral</strong>: suprimida en el CCyCN (existía en el Código de Vélez).</li>
+        </ul>
+        <br>
+        <strong>B) Cosas muebles</strong> (art. 227): las que pueden desplazarse por sí mismas o por una fuerza externa.
+        <ul>
+          <li><strong>Semovientes</strong>: los animales (se mueven por sí mismos).</li>
+          <li><strong>Propiamente dichas</strong>: mesas, sillas, vehículos, dinero.</li>
+        </ul>
+        <br>
+        <strong>Importancia de la clasificación</strong>: a) Transmisión: los inmuebles se transmiten por escritura pública + inscripción registral; los muebles registrables (autos, motos, barcos) también; los no registrables por simple tradición (entrega). b) Prescripción adquisitiva: plazos distintos (arts. 1898, 1899). c) Competencia judicial: para inmuebles, es competente el juez del lugar del inmueble. d) Garantías reales: hipoteca (inmuebles), prenda (muebles).
+        <br><br>
+        <strong>Cosas muebles registrables</strong>: autos (Ley 22.977), motos, aeronaves, buques, caballos de sangre pura. Su transmisión requiere inscripción en el registro correspondiente.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏠 Ejemplo real</div>
+        <div class="ex-txt">Un edificio de departamentos es inmueble por naturaleza (art. 225). Los aires acondicionados empotrados en la pared son inmuebles por accesión física (art. 226) — no pueden sacarse sin dañar el inmueble. Pero los splits portátiles son muebles. Si se vende el departamento sin aclarar nada, los aires empotrados van incluidos; los portátiles, no (art. 228 CCyCN — accesorios).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 225</span><span class="ltag">Art. 226</span><span class="ltag">Art. 227</span><span class="ltag">Art. 228</span><span class="ltag">Arts. 1898–1899</span><span class="ltag">Ley 22.977</span></div>
+    </div></div>
+  </div>
+
+  <!-- 12.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">12.3</div>
+      <div class="acc-title">Clasificaciones Adicionales — Fungibles, Consumibles, Divisibles, Principales y Accesorias</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Cosas fungibles</strong> (art. 232): aquellas en que todo individuo de la especie equivale a otro de la misma especie en igual cantidad y calidad. Ej: el dinero, los cereales, el petróleo. Pueden reemplazarse unas por otras. Importancia: en el mutuo (préstamo de consumo), se devuelve igual cantidad y calidad, no la misma cosa.
+        <br><br>
+        <strong>Cosas no fungibles</strong>: individualidad propia que las hace irreemplazables. Ej: una obra de arte original, un automóvil con número de chasis específico.
+        <br><br>
+        <strong>Cosas consumibles</strong> (art. 231): aquellas cuya existencia termina con el primer uso. Ej: los alimentos, el combustible, el dinero (en sentido económico). <strong>Cosas no consumibles</strong>: admiten usos reiterados sin que se alteren sustancialmente (un libro, una mesa).
+        <br><br>
+        <strong>Cosas divisibles</strong> (art. 228): las que pueden fraccionarse sin que las partes pierdan su valor proporcional. Ej: una hectárea de campo puede dividirse en fracciones menores. <strong>Cosas indivisibles</strong>: la división las destruye o hace perder su valor. Ej: un animal vivo, un automóvil.
+        <br><br>
+        <strong>Cosas principales</strong> (art. 229): existen por sí mismas, sin depender de otras. Ej: un departamento. <strong>Cosas accesorias</strong> (art. 230): existen en función de la cosa principal. Ej: la llave del departamento, los accesorios de un auto. Principio: lo accesorio sigue la suerte de lo principal (art. 230).
+        <br><br>
+        <strong>Frutos y productos</strong> (art. 233): <em>frutos</em>: lo que la cosa produce periódicamente sin alteración de su sustancia (frutos naturales: manzanas; frutos civiles: el alquiler; frutos industriales: la cosecha). <em>Productos</em>: lo que se extrae de la cosa con disminución de su sustancia (petróleo, minerales).
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🌾 Ejemplo real</div>
+        <div class="ex-txt">Una campo de soja produce 500 toneladas por año → <strong>fruto industrial</strong> (art. 233 CCyCN). Si se extrae petróleo del subsuelo → <strong>producto</strong> (se agota el recurso). Las manzanas que caen naturalmente del árbol → <strong>fruto natural</strong>. El alquiler mensual que paga el arrendatario → <strong>fruto civil</strong>. Esta clasificación es clave para determinar quién tiene derecho sobre ellos en el usufructo (art. 2129: el usufructuario tiene derecho a los frutos, no a los productos).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 228</span><span class="ltag">Art. 229</span><span class="ltag">Art. 230</span><span class="ltag">Art. 231</span><span class="ltag">Art. 232</span><span class="ltag">Art. 233</span><span class="ltag">Art. 2129</span></div>
+    </div></div>
+  </div>
+
+  <!-- 12.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">12.4</div>
+      <div class="acc-title">Bienes con Relación a las Personas — Bienes del Estado y Bienes Privados</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Bienes pertenecientes al dominio público del Estado</strong> (art. 235): son inalienables, inembargables e imprescriptibles. Ejemplos: el mar territorial (art. 235 inc. a), los ríos y sus orillas (inc. b), los lagos navegables (inc. c), las islas no cedidas a particulares, el espacio aéreo (inc. d), las calles, plazas y parques públicos (inc. f), los documentos oficiales (inc. g), las ruinas arqueológicas (inc. h).
+        <br><br>
+        <strong>Bienes pertenecientes al dominio privado del Estado</strong> (art. 236): los inmuebles que carecen de dueño (art. 236 inc. a), las minas de oro, plata, cobre, piedras preciosas y demás sustancias fósiles (inc. b, remisión al Código de Minería), los lagos no navegables (inc. c), las cosas muebles de dueño desconocido (inc. d), los bienes adquiridos por el Estado por cualquier título (inc. e).
+        <br><br>
+        <strong>Uso y goce de los bienes públicos</strong> (art. 237): el uso por los particulares puede ser libre y gratuito (plazas, playas) o por concesión o permiso del Estado. <strong>Afectación y desafectación</strong>: un bien del dominio privado puede incorporarse al dominio público por afectación (decreto o ley), y viceversa.
+        <br><br>
+        <strong>Bienes de los particulares</strong> (art. 238): todos los bienes que no pertenecen al Estado son de propiedad de los particulares, con sujeción a las disposiciones del CCyCN y las leyes especiales.
+        <br><br>
+        <strong>Aguas de los particulares</strong> (art. 239): el agua que surge o corre en terrenos privados pertenece a sus dueños, quienes pueden usarla pero deben seguir el cauce natural y no perjudicar a terceros.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🌊 Ejemplo real</div>
+        <div class="ex-txt">Las playas de la Costa Atlántica son <strong>bienes del dominio público</strong> del Estado (art. 235 inc. b CCyCN). Ningún particular puede apropiárselas ni cerrarlas. Sin embargo, en la práctica, algunos municipios otorgaron concesiones irregulares a balnearios que cercaron el acceso. La justicia ha ordenado reiteradamente liberar el acceso público — el dominio público es imprescriptible e inalienable (art. 237).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 235</span><span class="ltag">Art. 236</span><span class="ltag">Art. 237</span><span class="ltag">Art. 238</span><span class="ltag">Art. 239</span></div>
+    </div></div>
+  </div>
+
+  <!-- 12.5 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">12.5</div>
+      <div class="acc-title">Bienes con Relación a los Derechos de Incidencia Colectiva — Propiedad Indígena</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Bienes referidos a derechos de incidencia colectiva</strong> (art. 240): el ejercicio de los derechos individuales sobre bienes (incluso los privados) está limitado de modo que no afecte:
+        <ul>
+          <li>El funcionamiento y la sustentabilidad de los ecosistemas de la flora, la fauna, la biodiversidad, el agua, los valores culturales, el paisaje.</li>
+          <li>Los derechos de incidencia colectiva en general.</li>
+        </ul>
+        <br>
+        <strong>Art. 241</strong>: cualquier persona puede exigir el cumplimiento de estas restricciones. Esta norma constitucionaliza el derecho ambiental dentro del CCyCN.
+        <br><br>
+        <strong>Bienes de los pueblos indígenas</strong> (arts. 18 y 240 CCyCN + art. 75 inc. 17 CN): las comunidades indígenas tienen derecho a la posesión y propiedad comunitaria de las tierras que tradicionalmente ocupan. El Estado debe reconocer esa propiedad y regularizarla. Esta propiedad es <em>comunitaria</em> (no individual), <em>inalienable</em>, <em>inembargable</em> e <em>imprescriptible</em>.
+        <br><br>
+        <strong>Análisis del art. 75 inc. 17 CN</strong>: reconoce la preexistencia étnica y cultural de los pueblos indígenas argentinos; su personería jurídica; la posesión y propiedad comunitaria de las tierras; la participación en la gestión de los recursos naturales. Ley 23.302 (Política Indígena y Apoyo a las Comunidades Aborígenes). <strong>Norma primera del art. 9 de la Ley 26.994</strong>: las comunidades indígenas están reconocidas como personas jurídicas.
+        <br><br>
+        <strong>Propiedad comunitaria indígena</strong>: diferencias con la propiedad individual del CCyCN:
+        <ul>
+          <li>Es colectiva: no puede dividirse ni adjudicarse individualmente.</li>
+          <li>Es inalienable: no puede venderse ni cederse.</li>
+          <li>Está vinculada a la identidad cultural y la cosmovisión del pueblo.</li>
+          <li>El Estado tiene obligación de consulta previa, libre e informada antes de realizar actividades en esos territorios (Convenio 169 OIT, Ley 24.071).</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🌿 Ejemplo real — Caso Qom</div>
+        <div class="ex-txt">La comunidad <strong>Qom de Formosa</strong> fue desalojada de tierras que ocupaba ancestralmente para instalar un emprendimiento agropecuario. La CSJN (2010, caso "Comunidad Indígena Eben Ezer") ordenó la restitución de las tierras aplicando el art. 75 inc. 17 CN y el Convenio 169 OIT: la propiedad comunitaria indígena tiene jerarquía constitucional y no puede ser desconocida por un decreto provincial. En 2026, el INAI (Instituto Nacional de Asuntos Indígenas) continúa el proceso de regularización de tierras indígenas en todo el país.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 18 CCyCN</span><span class="ltag">Art. 240</span><span class="ltag">Art. 241</span><span class="ltag">Art. 75 inc. 17 CN</span><span class="ltag">Ley 23.302</span><span class="ltag">Conv. 169 OIT (Ley 24.071)</span></div>
+    </div></div>
+  </div>
+
+  <!-- 12.6 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">12.6</div>
+      <div class="acc-title">El Patrimonio — Concepto, Naturaleza y Funciones</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Concepto</strong>: el conjunto de bienes de una persona, con deducción de sus deudas. El patrimonio es el <em>activo menos el pasivo</em>. Tiene una función de garantía frente a los acreedores.
+        <br><br>
+        <strong>Teorías sobre el patrimonio</strong>:
+        <ul>
+          <li><strong>Teoría clásica o subjetiva</strong> (Aubry y Rau): el patrimonio es una universalidad jurídica ligada a la persona. Toda persona tiene un patrimonio; solo tiene uno; el patrimonio es inseparable de la persona. Consecuencias: no puede cederse el patrimonio en vida (salvo herencia futura prohibida), pero sí bienes individuales. Crítica: admite el patrimonio nulo (la persona sin bienes).</li>
+          <li><strong>Teoría objetiva o del patrimonio-afectación</strong> (Brinz, Bekker): el patrimonio es una masa de bienes afectada a un fin, con independencia de la persona. Permite los patrimonios separados: un mismo sujeto puede tener varios patrimonios afectados a fines distintos. Fundamento de los fideicomisos, las fundaciones, los patrimonios de afectación.</li>
+          <li><strong>Posición del CCyCN</strong>: adopta la teoría objetiva de modo práctico. Admite el <em>patrimonio de afectación</em> (art. 2 Ley 24.441 — fideicomiso; Ley 25.284 — fideicomisos financieros) y la empresa unipersonal (SAS unipersonal, Ley 27.349).</li>
+        </ul>
+        <br>
+        <strong>Universalidad de hecho y de derecho</strong>: el patrimonio es una universalidad de derecho (la ley la crea y le da régimen propio); una biblioteca es una universalidad de hecho (la voluntad del dueño agrupa objetos). <strong>Importancia del patrimonio</strong>: es la garantía común de los acreedores (art. 743 CCyCN); el deudor responde con todos sus bienes presentes y futuros, excepto los inembargables (art. 744).
+        <br><br>
+        <strong>Bienes inembargables</strong> (art. 744): el lecho del deudor y su familia, los instrumentos necesarios para el ejercicio de su profesión, los bienes afectados a un servicio público indispensable, el salario (hasta cierto límite), etc.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏦 Ejemplo real — Patrimonio de afectación</div>
+        <div class="ex-txt">El <strong>fideicomiso</strong> (Ley 24.441): una constructora transfiere un inmueble a un fideicomiso de construcción. Ese inmueble queda afectado al proyecto — los acreedores de la constructora <strong>no pueden cobrarse</strong> sobre ese bien (art. 14 Ley 24.441). Es un patrimonio de afectación: separado del patrimonio general de la constructora, protegido de sus deudas personales. Esto es la teoría objetiva del patrimonio en acción.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 15 CCyCN</span><span class="ltag">Art. 743 CCyCN</span><span class="ltag">Art. 744 CCyCN</span><span class="ltag">Ley 24.441</span><span class="ltag">Ley 27.349</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel12 -->
+
+<!-- ═══════════════════════════════════════
+     PANEL 13 — UNIDAD 13: CAUSA DE LA RELACIÓN JURÍDICA — HECHOS Y ACTOS JURÍDICOS
+═══════════════════════════════════════ -->
+<div class="panel" id="panel13">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">13</div>
+      <div class="ub-title">Causa de la Relación Jurídica — Hechos y Actos Jurídicos</div>
+      <div class="ub-sub">Hecho Jurídico · Acto Voluntario · Acto Jurídico · Forma · Prueba · Instrumentos</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo III</span>
+        <span class="utag">Arts. 257–312 CCyCN</span>
+        <span class="utag">Arts. 313–364 CCyCN</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&q=80" alt="Actos Jurídicos">
+  </div>
+
+  <!-- 13.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.1</div>
+      <div class="acc-title">Hecho Jurídico — Concepto, Clasificación y Efectos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 257 CCyCN</strong>: "El hecho jurídico es el acontecimiento que, conforme al ordenamiento jurídico, produce el nacimiento, modificación o extinción de relaciones o situaciones jurídicas."
+        <br><br>
+        <strong>Clasificación de los hechos jurídicos</strong>:
+        <ul>
+          <li><strong>Naturales o externos</strong> (art. 257): no interviene la voluntad humana como causa eficiente. Ej: el nacimiento, la muerte, el paso del tiempo (prescripción), el terremoto (caso fortuito), la granizada (frustración del contrato).</li>
+          <li><strong>Humanos o actos</strong> (art. 258): la voluntad humana interviene. Se subdividen en:
+            <ul>
+              <li><strong>Voluntarios</strong>: realizados con discernimiento, intención y libertad (art. 260).</li>
+              <li><strong>Involuntarios</strong>: sin alguno de esos elementos (art. 261).</li>
+            </ul>
+          </li>
+        </ul>
+        <br>
+        <strong>Efectos del hecho jurídico</strong>: los que el ordenamiento atribuye — pueden ser deseados o no por quien lo produce. El ordenamiento jurídico es el que decide qué hechos tienen relevancia jurídica. El mismo hecho (un terremoto) puede generar efectos jurídicos múltiples: caso fortuito que exime de responsabilidad contractual, causa de declaración de zona de desastre, origen de seguros, etc.
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Hecho natural con efectos jurídicos</div>
+          <div class="ib-text">La <strong>muerte</strong> de una persona (art. 93 CCyCN) es un hecho natural que extingue la personalidad jurídica, disuelve el matrimonio, abre la sucesión, extingue las obligaciones personalísimas y transmite el patrimonio a los herederos. Múltiples efectos jurídicos de un solo hecho.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Hecho humano voluntario lícito</div>
+          <div class="ib-text">Firmar un contrato de trabajo es un acto humano voluntario (hay discernimiento, intención y libertad), lícito (no contrario a la ley), y es un acto jurídico (destinado a producir efectos jurídicos: obligación de trabajar + pagar salario).</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🌪 Ejemplo real</div>
+        <div class="ex-txt">Las <strong>inundaciones de La Plata</strong> (2013) fueron hechos naturales (lluvias extraordinarias) que produjeron múltiples efectos jurídicos: a) caso fortuito → eximió a deudores de cumplir contratos temporalmente; b) originó demandas contra la Provincia de Buenos Aires por deficiencia en las obras de infraestructura (responsabilidad del Estado); c) generó cobros de seguros por daños; d) suspendió plazos procesales judiciales por fuerza mayor.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 257 CCyCN</span><span class="ltag">Art. 258 CCyCN</span><span class="ltag">Art. 260 CCyCN</span><span class="ltag">Art. 261 CCyCN</span></div>
+    </div></div>
+  </div>
+
+  <!-- 13.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.2</div>
+      <div class="acc-title">Acto Voluntario — Elementos Internos: Discernimiento, Intención y Libertad</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 260 CCyCN</strong>: "El acto voluntario es el ejecutado con discernimiento, intención y libertad, que se manifiesta por un hecho exterior."
+        <br><br>
+        Los tres <strong>elementos internos de la voluntad</strong>:
+        <ul>
+          <li><strong>Discernimiento</strong>: aptitud general de la inteligencia para conocer y comprender los actos y sus consecuencias. Causas obstativas (art. 261): privación accidental de la razón (embriaguez, hipnosis, shock), actos ilícitos del menor de 10 años, actos lícitos del menor de 13 años.</li>
+          <li><strong>Intención</strong>: propósito de realizar un acto determinado y de que produzca los efectos que le son propios. Causas obstativas: el <em>error</em> (arts. 265-270) y el <em>dolo</em> (arts. 271-275) como vicios que distorsionan la intención.</li>
+          <li><strong>Libertad</strong>: ausencia de coerción externa. Causa obstativa: la <em>violencia</em> (arts. 276-278) — fuerza física irresistible o intimidación moral.</li>
+        </ul>
+        <br>
+        El acto es involuntario si falta alguno de estos tres elementos (art. 261). El acto involuntario no produce obligaciones civiles del agente, salvo enriquecimiento sin causa (art. 262).
+        <br><br>
+        <strong>Manifestación de la voluntad</strong> (art. 262): puede ser:
+        <ul>
+          <li><strong>Expresa</strong>: oral, escrita, por signos inequívocos o por la ejecución de un hecho material.</li>
+          <li><strong>Tácita</strong>: resulta de actos que permiten conocer con certidumbre la voluntad.</li>
+          <li><strong>Por el silencio</strong> (art. 263): el silencio no implica consentimiento, salvo que haya un deber de expedirse.</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🧠 Ejemplo real — Los tres elementos</div>
+        <div class="ex-txt">Un gerente firma un contrato multimillonario bajo amenaza de muerte ("si no firmás, te mato"). Tiene <strong>discernimiento</strong> (es adulto y comprende el acto), tiene <strong>intención</strong> (quiere firmarlo para salvar su vida), pero le falta <strong>libertad</strong> — hay violencia moral que vicia la voluntad (art. 276 CCyCN). El contrato es anulable por vicio de violencia. Si hubiera estado drogado, le faltaría el discernimiento. Si le hubieran dicho que firmaba un recibo de sueldo cuando en realidad era una fianza, le faltaría intención (error sobre la naturaleza del acto, art. 267 inc. a).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 260</span><span class="ltag">Art. 261</span><span class="ltag">Art. 262</span><span class="ltag">Art. 263</span><span class="ltag">Art. 265</span><span class="ltag">Art. 271</span><span class="ltag">Art. 276</span></div>
+    </div></div>
+  </div>
+
+  <!-- 13.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.3</div>
+      <div class="acc-title">Vicios de la Voluntad — Error, Dolo y Violencia</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>A) El Error</strong> (arts. 265-270): falso conocimiento de la realidad que vicia la intención.
+        <ul>
+          <li><strong>Error de derecho</strong> (art. 8): la ignorancia de la ley no es excusa. No vicia la voluntad, salvo que sea inducido por dolo de la contraparte.</li>
+          <li><strong>Error de hecho</strong> (art. 265): vicia la voluntad si es esencial y excusable.</li>
+          <li><strong>Requisitos del error de hecho invalidante</strong> (art. 265): esencial (recae sobre algo determinante del acto) y excusable (una persona razonable no lo habría sufrido con la diligencia normal).</li>
+          <li><strong>Supuestos de error esencial</strong> (art. 267): sobre la naturaleza del acto, sobre el objeto principal, sobre la causa principal, sobre la cualidad de la persona, sobre el contenido.</li>
+          <li><strong>Error reconocible</strong> (art. 266): si la contraparte pudo conocer el error con una actitud de buena fe y diligencia razonable.</li>
+          <li><strong>Error en la declaración</strong> (art. 270): el error de pluma (escribir lo que no se quiso decir).</li>
+          <li><strong>Subsistencia del acto</strong> (art. 269): si la contraparte ofrece ejecutar el acto como fue querido por el errans, el acto puede subsistir.</li>
+        </ul>
+        <br>
+        <strong>B) El Dolo</strong> (arts. 271-275): el engaño intencional que induce a la otra parte a celebrar un acto.
+        <ul>
+          <li><strong>Dolo esencial</strong> (art. 272): determinante de la voluntad de la víctima; sin él no habría celebrado el acto. Consecuencia: nulidad del acto + indemnización de daños.</li>
+          <li><strong>Dolo incidental</strong> (art. 273): influye en las condiciones del acto pero no era determinante. Consecuencia: solo indemnización, el acto subsiste.</li>
+          <li><strong>Dolo de un tercero</strong> (art. 274): si la contraparte conocía o debía conocer el dolo del tercero, el acto es anulable.</li>
+          <li><strong>Dolo recíproco</strong> (art. 275): ninguna de las partes puede alegar el dolo de la otra si ambas obraron con dolo.</li>
+        </ul>
+        <br>
+        <strong>C) La Violencia</strong> (arts. 276-278):
+        <ul>
+          <li><strong>Fuerza irresistible</strong> (art. 276): compulsión física que priva de toda posibilidad de elección.</li>
+          <li><strong>Intimidación</strong> (art. 276): amenaza de sufrir un mal grave, inminente y futuro. El mal puede ser a la persona, al honor o a los bienes del agente o de un tercero (cónyuge, descendiente).</li>
+          <li><strong>Requisitos</strong> (art. 277): que sea grave, injusta y determinante.</li>
+          <li><strong>Temor reverencial</strong> (art. 278): el solo temor de desagradar a una persona a quien se debe respeto no basta para viciar el acto.</li>
+          <li><strong>Violencia ejercida por un tercero</strong> (art. 278): igual efecto que la ejercida por la contraparte.</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚖ Ejemplo real — Dolo esencial</div>
+        <div class="ex-txt">Un vendedor le muestra a un comprador un informe falso de ARBA que acredita que el inmueble no tiene deudas de ABL. El comprador firma la escritura. Luego descubre una deuda de $500.000. El informe falso es <strong>dolo esencial</strong> (art. 272 CCyCN): sin ese engaño el comprador no habría comprado. Puede pedir la nulidad del acto + daños y perjuicios, incluyendo el daño moral por el engaño sufrido.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 265</span><span class="ltag">Art. 266</span><span class="ltag">Art. 267</span><span class="ltag">Art. 269</span><span class="ltag">Art. 270</span><span class="ltag">Art. 271</span><span class="ltag">Art. 272</span><span class="ltag">Art. 273</span><span class="ltag">Art. 274</span><span class="ltag">Art. 275</span><span class="ltag">Art. 276</span><span class="ltag">Art. 277</span><span class="ltag">Art. 278</span></div>
+    </div></div>
+  </div>
+
+  <!-- 13.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.4</div>
+      <div class="acc-title">Acto Jurídico — Concepto, Elementos y Clasificación</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 259 CCyCN</strong>: "El acto jurídico es el acto voluntario lícito que tiene por fin inmediato la adquisición, modificación o extinción de relaciones o situaciones jurídicas."
+        <br><br>
+        <strong>Diferencia con el simple acto lícito</strong> (art. 258): el simple acto lícito produce efectos que la ley atribuye al hecho aunque el agente no los haya querido (ej: encontrar una cosa perdida — el hallador no quiere obligarse pero la ley le impone deberes). El acto jurídico produce los efectos <em>queridos</em> por el agente.
+        <br><br>
+        <strong>Elementos esenciales del acto jurídico</strong>:
+        <ul>
+          <li><strong>Sujeto</strong>: persona humana o jurídica capaz.</li>
+          <li><strong>Objeto</strong> (art. 279): debe ser lícito, posible, determinado o determinable, no contrario al orden público ni a la moral. No puede ser la persona humana ni sus derechos personalísimos (salvo los actos lícitos de disposición).</li>
+          <li><strong>Causa</strong> (arts. 281-283): fin inmediato que determina la voluntad del otorgante; también los motivos exteriorizados. Presunción de causa (art. 282). Falsa causa (art. 283).</li>
+          <li><strong>Forma</strong> (arts. 284-288): modo de exteriorizar la voluntad; principio de libertad de formas con excepciones.</li>
+        </ul>
+        <br>
+        <strong>Clasificaciones del acto jurídico</strong>:
+        <ul>
+          <li><strong>Unilaterales</strong> (una voluntad: testamento, reconocimiento de hijo) / <strong>bilaterales</strong> (dos voluntades: contrato) / <strong>plurilaterales</strong> (más de dos).</li>
+          <li><strong>Entre vivos</strong> (surtiendo efectos en vida de las partes) / <strong>de última voluntad</strong> (testamento: efectos post mortem).</li>
+          <li><strong>Onerosos</strong> (hay contraprestación: compraventa) / <strong>gratuitos</strong> (donación).</li>
+          <li><strong>Formales</strong> (la ley exige una forma determinada, arts. 285-286) / <strong>no formales</strong> (libertad de formas, art. 284).</li>
+          <li><strong>Patrimoniales</strong> (contenido económico) / <strong>extrapatrimoniales</strong> (reconocimiento de filiación).</li>
+          <li><strong>Principales</strong> (existen por sí mismos) / <strong>accesorios</strong> (dependen de uno principal: fianza, hipoteca).</li>
+          <li><strong>Puros</strong> (sin modalidades) / <strong>modales</strong> (con condición, plazo o cargo).</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📝 Ejemplo real — Acto jurídico vs. simple acto lícito</div>
+        <div class="ex-txt"><strong>Acto jurídico</strong>: firmar un contrato de compraventa de un auto — el comprador quiere adquirir el dominio; el vendedor quiere obtener el precio. Los efectos (transferencia del dominio y pago) son exactamente los que las partes buscaron. <strong>Simple acto lícito</strong>: Pedro encuentra la billetera perdida de María en la calle. Pedro no quiso obligarse a nada, pero la ley le impone el deber de restituirla (art. 1955 CCyCN — hallazgo). Los efectos son los que la ley atribuye al hecho, no los que Pedro buscó.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 257</span><span class="ltag">Art. 258</span><span class="ltag">Art. 259</span><span class="ltag">Art. 279</span><span class="ltag">Art. 281</span><span class="ltag">Art. 282</span><span class="ltag">Art. 283</span><span class="ltag">Art. 284</span></div>
+    </div></div>
+  </div>
+
+  <!-- 13.5 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.5</div>
+      <div class="acc-title">Forma y Prueba de los Actos Jurídicos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Principio de libertad de formas</strong> (art. 284): si la ley no designa una forma determinada, las partes pueden utilizar la que estimen conveniente. La forma es el modo de exteriorizar la voluntad.
+        <br><br>
+        <strong>Forma impuesta</strong>: cuando la ley exige una forma específica, distinguimos:
+        <ul>
+          <li><strong>Forma solemne absoluta</strong>: la inobservancia de la forma prescripta priva al acto de todos sus efectos jurídicos (ej: testamento ológrafo sin firma → nulidad total, art. 2477).</li>
+          <li><strong>Forma solemne relativa</strong> (art. 285): la inobservancia de la forma impide que el acto produzca sus efectos propios, pero vale como acto en que las partes se han obligado a otorgar la forma requerida. Ej: boleto de compraventa de inmueble (art. 1017 + art. 285 → el boleto obliga a escriturar).</li>
+          <li><strong>Forma ad probationem</strong>: requerida solo para probar el acto, no para su validez.</li>
+        </ul>
+        <br>
+        <strong>Actos que deben ser otorgados en escritura pública</strong> (art. 1017):
+        <ul>
+          <li>Los contratos que tienen por objeto la adquisición, modificación o extinción de derechos reales sobre inmuebles.</li>
+          <li>Los contratos que tienen por objeto derechos dudosos o litigiosos sobre inmuebles.</li>
+          <li>Los actos que sean accesorios de otros otorgados en escritura pública.</li>
+          <li>Los demás contratos que por acuerdo de partes o disposición de la ley, deben ser otorgados en escritura pública.</li>
+        </ul>
+        <br>
+        <strong>Expresión escrita</strong> (art. 286): puede hacerse en cualquier soporte, siempre que sea inteligible. El texto digitalizado vale como expresión escrita.
+        <br><br>
+        <strong>Firma</strong> (art. 288): es el requisito para los instrumentos privados. La firma electrónica y digital se equiparan a la firma ológrafa cuando cumplen los requisitos de la Ley 25.506 (firma digital).
+        <br><br>
+        <strong>Prueba de los actos jurídicos</strong>: los actos pueden probarse por cualquier medio admitido, salvo que la ley exija una forma específica. <strong>Medios de prueba</strong>: instrumentos públicos y privados, testigos, presunciones, peritos, informes. Limitaciones a la prueba testimonial (art. 1019): para contratos que deben hacerse por escrito, no puede probarse solo con testigos si la parte interesada lo impugna.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏠 Ejemplo real — Boleto de compraventa</div>
+        <div class="ex-txt">Juan firma un boleto de compraventa de un departamento con María por $50.000.000. Luego María se niega a escriturar porque consiguió otro comprador que le ofrece más. El boleto no es escritura pública (forma solemne relativa, art. 285 CCyCN), pero Juan puede demandar el <em>otorgamiento de la escritura</em> (art. 1018): el juez puede suscribir la escritura en rebeldía de María. El boleto tiene plena eficacia como obligación de escriturar.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 284</span><span class="ltag">Art. 285</span><span class="ltag">Art. 286</span><span class="ltag">Art. 288</span><span class="ltag">Art. 1017</span><span class="ltag">Art. 1018</span><span class="ltag">Art. 1019</span><span class="ltag">Ley 25.506</span></div>
+    </div></div>
+  </div>
+
+  <!-- 13.6 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.6</div>
+      <div class="acc-title">Instrumentos Públicos y Privados — Escritura Pública</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>A) Instrumentos públicos</strong> (art. 289): son los otorgados por un funcionario público en el marco de su competencia. Enumeración: escrituras públicas (art. 289 inc. a), instrumentos que extienden los escribanos o funcionarios públicos con los recaudos legales requeridos (inc. b), los títulos emitidos por el Estado (inc. c).
+        <br><br>
+        <strong>Requisitos</strong> (art. 290): a) actuación del oficial público dentro de su competencia material y territorial; b) cumplimiento de las formalidades legales; c) ausencia de inhabilidades para actuar (parentesco, interés propio, art. 291).
+        <br><br>
+        <strong>Fe pública y eficacia probatoria</strong> (art. 296): el instrumento público hace plena fe: a) en cuanto a que se ha realizado el acto; b) en cuanto al lugar, fecha y personas ante quienes se realizó; c) en cuanto al contenido de las declaraciones de las partes. Para desvirtuar la fe pública se requiere <em>redargución de falsedad</em> (acción civil o querella criminal).
+        <br><br>
+        <strong>Escritura pública</strong> (arts. 299-309): instrumento otorgado por un escribano público en su protocolo. Requisitos: protocolo numerado, unidad de acto, firma de las partes y del escribano, testigos (en ciertos casos). <strong>Actas notariales</strong> (art. 310): comprueban hechos presenciados por el escribano.
+        <br><br>
+        <strong>B) Instrumentos privados</strong> (arts. 313-319): otorgados por las partes sin intervención de un oficial público. Requisito esencial: la <strong>firma</strong> (art. 313). <strong>Doble ejemplar</strong> (art. 315): los contratos bilaterales deben redactarse en tantos ejemplares como partes haya con un interés distinto. <strong>Eficacia probatoria</strong> (art. 314): el instrumento privado reconocido tiene el mismo valor que el instrumento público entre las partes y sus sucesores. <strong>Fecha cierta</strong> (art. 317): oponible a terceros recién desde que: el instrumento fue presentado en juicio, desde la fecha de la certificación notarial, desde el fallecimiento de quien lo suscribió, o desde su inscripción en registro público.
+        <br><br>
+        <strong>C) Instrumentos particulares no firmados</strong> (art. 319): tickets, facturas, registros contables — su valor probatorio lo determina el juez según las circunstancias.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📋 Ejemplo real — Fecha cierta</div>
+        <div class="ex-txt">Un contrato de alquiler firmado en papel simple (instrumento privado) tiene plena validez entre las partes desde la firma. Pero si el propietario muere y sus herederos niegan la existencia del contrato, el inquilino necesita acreditar la <strong>fecha cierta</strong> (art. 317 CCyCN): si no certificó las firmas ante escribano ni lo presentó en juicio antes del fallecimiento, los herederos pueden desconocer que el contrato existía antes del deceso. Por eso los contratos de alquiler se certifican notarialmente.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 289</span><span class="ltag">Art. 290</span><span class="ltag">Art. 291</span><span class="ltag">Art. 296</span><span class="ltag">Art. 299</span><span class="ltag">Art. 310</span><span class="ltag">Art. 313</span><span class="ltag">Art. 314</span><span class="ltag">Art. 315</span><span class="ltag">Art. 317</span><span class="ltag">Art. 319</span></div>
+    </div></div>
+  </div>
+
+  <!-- 13.7 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.7</div>
+      <div class="acc-title">Vicios Propios de los Actos Jurídicos — Lesión, Simulación y Fraude</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>A) Lesión</strong> (art. 332 CCyCN): se configura cuando una persona explotando la necesidad, debilidad psíquica o inexperiencia de otra, obtiene una ventaja patrimonial evidentemente desproporcionada y sin justificación. Elementos:
+        <ul>
+          <li><strong>Objetivo</strong>: desproporción evidente entre las prestaciones.</li>
+          <li><strong>Subjetivo — parte perjudicada</strong>: estado de necesidad, debilidad psíquica o inexperiencia.</li>
+          <li><strong>Subjetivo — parte beneficiada</strong>: explotación de ese estado.</li>
+        </ul>
+        Consecuencias: nulidad del acto o ajuste equitativo de las prestaciones. Prescripción: 2 años desde la celebración del acto (art. 2562 inc. a).
+        <br><br>
+        <strong>B) Simulación</strong> (arts. 333-337): el acto simulado es el que tiene una apariencia contraria a la realidad. Clases: <em>absoluta</em> (el acto no existe en absoluto; ej: venta ficticia para ocultar bienes a acreedores) o <em>relativa</em> (el acto real está encubierto por otro aparente; ej: donación encubierta como compraventa para evitar el impuesto de sellos). Lícita (art. 334: si no perjudica a terceros ni viola la ley) o ilícita (la mayoría de los casos). <strong>Acción de simulación</strong>: entre las partes se prueba con el contradocumento; frente a terceros, por cualquier medio. Efectos (art. 337): si la simulación es ilícita, el acto es inoponible a los terceros perjudicados.
+        <br><br>
+        <strong>C) Fraude</strong> (arts. 338-342): el deudor realiza actos jurídicos reales y válidos, pero en perjuicio de sus acreedores. <strong>Acción pauliana o revocatoria</strong> (art. 338): el acreedor puede impugnar los actos del deudor realizados en perjuicio de sus derechos. Requisitos: a) el crédito es anterior al acto impugnado (salvo fraude preordenado); b) el acto causa o agrava la insolvencia del deudor; c) en actos a título oneroso: el tercero conocía o debía conocer la insolvencia. Efectos (art. 342): el acto es inoponible al acreedor accionante (no es nulo erga omnes).
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Lesión — Ejemplo real</div>
+          <div class="ib-text">Un jubilado necesitado urgentemente de dinero vende su casa valuada en $20M por solo $5M, bajo presión de un comprador que se aprovecha de su situación. El jubilado puede pedir la nulidad (art. 332 CCyCN) o el ajuste del precio a valor de mercado, probando su estado de necesidad y la explotación del comprador.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Acción Pauliana — Ejemplo real</div>
+          <div class="ib-text">Un deudor que debe $5M a su banco dona su único inmueble a su hijo para impedir que el banco lo ejecute. El banco puede ejercer la acción pauliana (art. 338 CCyCN): el acto de donación le es inoponible; el banco puede ejecutar el inmueble aunque esté a nombre del hijo.</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🎭 Ejemplo real — Simulación</div>
+        <div class="ex-txt">Un empresario que tiene juicios laborales pendientes "vende" su casa a su esposa por un precio vil (simulación relativa). La venta es ficticia: el dinero nunca se pagó. Los trabajadores demandan. El juez acepta la acción de simulación (art. 333 CCyCN): la "venta" encubrió una donación sin causa. Declara inoponible el acto a los acreedores laborales, que pueden ejecutar la casa aunque esté a nombre de la esposa.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 332</span><span class="ltag">Art. 333</span><span class="ltag">Art. 334</span><span class="ltag">Art. 335</span><span class="ltag">Art. 336</span><span class="ltag">Art. 337</span><span class="ltag">Art. 338</span><span class="ltag">Art. 339</span><span class="ltag">Art. 340</span><span class="ltag">Art. 342</span><span class="ltag">Art. 2562</span></div>
+    </div></div>
+  </div>
+
+  <!-- 13.8 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">13.8</div>
+      <div class="acc-title">Nulidad de los Actos Jurídicos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Concepto</strong> (art. 386): la nulidad es la sanción legal que priva a un acto jurídico de sus efectos propios, o permite privarlo de ellos, por adolecer de un defecto originario, esencial e inherente a su estructura.
+        <br><br>
+        <strong>Clasificaciones</strong>:
+        <ul>
+          <li><strong>Nulidad absoluta</strong> (art. 386, 1° párr.): cuando el acto viola el orden público, la moral o las buenas costumbres. Puede alegarse por cualquier interesado, por el Ministerio Público, de oficio por el juez. No puede subsanarse por confirmación. Imprescriptible. Ej: contrato de esclavitud, contrato de prostitución, acto de incapaz absoluto.</li>
+          <li><strong>Nulidad relativa</strong> (art. 388): protege intereses privados. Solo puede alegarla quien está protegido por ella. Puede confirmarse (art. 393). Prescribe. Ej: acto celebrado con dolo, error, violencia; acto del incapaz relativo.</li>
+          <li><strong>Nulidad total</strong> (art. 389): afecta todo el acto.</li>
+          <li><strong>Nulidad parcial</strong> (art. 389): afecta una cláusula; el resto del acto puede subsistir si es separable.</li>
+        </ul>
+        <br>
+        <strong>Efectos de la nulidad</strong> (arts. 390-392): el acto nulo vuelve las cosas al estado anterior. Las partes deben restituirse mutuamente lo que recibieron. Excepciones: si una parte actuó de buena fe y la otra de mala fe (art. 391). <strong>Confirmación</strong> (arts. 393-395): el acto de nulidad relativa puede confirmarse — la parte legitimada renuncia a la acción de nulidad. Requisitos: conocimiento del vicio + voluntad de confirmarlo. <strong>Retroactividad</strong> (art. 390): la nulidad se retrotrae al momento de celebración del acto. <strong>Efectos respecto de terceros de buena fe</strong> (art. 392): el tercero de buena fe y a título oneroso que adquirió derechos del titular aparente está protegido — la nulidad no le afecta.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚖ Ejemplo real — Nulidad absoluta vs. relativa</div>
+        <div class="ex-txt"><strong>Nulidad absoluta</strong>: un contrato de compraventa de cocaína es nulo de nulidad absoluta por objeto ilícito (art. 279 + 386 CCyCN). El juez puede declararla de oficio. No puede confirmarse jamás. <strong>Nulidad relativa</strong>: un menor de 16 años vende su moto sin autorización de sus padres. El acto es nulo de nulidad relativa (art. 388): solo los padres o el propio menor (cuando sea mayor) pueden pedirla. Si el menor, al cumplir 18 años, cobra el precio y usa el dinero → confirmación tácita (art. 394) → no puede pedir la nulidad.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 279</span><span class="ltag">Art. 386</span><span class="ltag">Art. 387</span><span class="ltag">Art. 388</span><span class="ltag">Art. 389</span><span class="ltag">Art. 390</span><span class="ltag">Art. 391</span><span class="ltag">Art. 392</span><span class="ltag">Art. 393</span><span class="ltag">Art. 394</span><span class="ltag">Art. 395</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel13 -->
+
+<div class="panel" id="panel14">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">14</div>
+      <div class="ub-title">Modalidades de los Actos Jurídicos y Representación</div>
+      <div class="ub-sub">Condición · Plazo · Cargo · Representación Voluntaria · Mandato · Poder</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo III</span>
+        <span class="utag">Arts. 343–381 CCyCN</span>
+        <span class="utag">Arts. 358–381 CCyCN</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=400&q=80" alt="Contratos y Representación">
+  </div>
+
+  <!-- 14.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">14.1</div>
+      <div class="acc-title">La Condición — Concepto, Clases y Efectos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 343 CCyCN</strong>: "Se denomina condición a la cláusula de los actos jurídicos por la cual las partes subordinan su plena eficacia o resolución a un hecho futuro e incierto."
+        <br><br>
+        <strong>Caracteres de la condición</strong>: a) Hecho <em>futuro</em> (no puede ser algo ya ocurrido). b) <em>Incierto</em> (si es seguro que ocurrirá, es un plazo; si no puede ocurrir, el acto es inválido). c) Subordinación de la eficacia o la resolución del acto.
+        <br><br>
+        <strong>Clasificaciones</strong>:
+        <ul>
+          <li><strong>Condición suspensiva</strong> (art. 343, 1° supuesto): el acto no produce sus efectos hasta que no ocurra el hecho condicionante. Ej: "te vendo el auto si apruebas el examen".</li>
+          <li><strong>Condición resolutoria</strong> (art. 343, 2° supuesto): el acto produce sus efectos desde el inicio, pero si ocurre el hecho condicionante, los efectos cesan. Ej: "te dono la casa, pero si te divorcias, me la devuelves".</li>
+          <li><strong>Condición potestativa</strong>: depende de la voluntad de una de las partes (válida si depende de un hecho del deudor, no de su mero capricho — art. 344).</li>
+          <li><strong>Condición causal</strong>: depende de un hecho ajeno a las partes.</li>
+          <li><strong>Condición mixta</strong>: depende en parte de la voluntad de una parte y en parte de hechos externos.</li>
+        </ul>
+        <br>
+        <strong>Condiciones prohibidas</strong> (art. 344): las contrarias a la ley, al orden público, a la moral o a las buenas costumbres. Son nulas y hacen nulo el acto si son condiciones suspensivas esenciales; si son resolutorias, se tienen por no escritas.
+        <br><br>
+        <strong>Inejecución de la condición</strong> (art. 345): si la condición no se cumple, los efectos del acto quedan sin producirse (suspensiva) o el acto queda firme (resolutoria). <strong>Cumplimiento de la condición</strong> (art. 346): retroactividad vs. irretroactividad — el CCyCN adopta el principio de <em>no retroactividad</em> como regla (salvo pacto en contrario). <strong>Pendiente la condición</strong> (art. 347): el titular del derecho puede ejercer actos conservatorios. <strong>Frustración de la condición</strong> (art. 348): si el cumplimiento de la condición es impedido por la parte a quien no favorece → se tiene por cumplida (buena fe).
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🎓 Ejemplo real — Condición suspensiva</div>
+        <div class="ex-txt">Los padres de Lucía le prometen: "Si te recibes de abogada, te compramos un departamento." Lucía se recibe. La condición suspensiva se cumplió (art. 343 CCyCN) → el acto produce sus efectos → los padres están obligados a comprar el departamento. Si Lucía hubiera abandonado la carrera → condición fallida → los padres no deben nada. Si los padres hubieran hecho imposible que ella rindiera (retirándole el dinero para anotarse) → condición tenida por cumplida (art. 348 — interferencia de mala fe).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 343</span><span class="ltag">Art. 344</span><span class="ltag">Art. 345</span><span class="ltag">Art. 346</span><span class="ltag">Art. 347</span><span class="ltag">Art. 348</span></div>
+    </div></div>
+  </div>
+
+  <!-- 14.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">14.2</div>
+      <div class="acc-title">El Plazo — Concepto, Clases y Efectos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 350 CCyCN</strong>: "La exigibilidad o la extinción de un acto jurídico pueden quedar diferidas al vencimiento de un plazo."
+        <br><br>
+        <strong>Caracteres del plazo</strong>: hecho <em>futuro</em> y <em>cierto</em> (se distingue de la condición en que el plazo es seguro — va a llegar). Si el momento exacto es incierto pero la llegada del hecho es cierta → plazo incierto (ej: "te pago cuando muera tu padre").
+        <br><br>
+        <strong>Clases</strong>:
+        <ul>
+          <li><strong>Plazo suspensivo o inicial</strong> (art. 350, 1° supuesto): la exigibilidad del derecho está diferida al vencimiento del plazo. Ej: "te pago el 1° de marzo".</li>
+          <li><strong>Plazo resolutorio o final</strong> (art. 350, 2° supuesto): el acto produce efectos hasta el vencimiento del plazo, en que cesan. Ej: contrato de alquiler por 2 años.</li>
+          <li><strong>Plazo cierto</strong>: la fecha es conocida (1° de enero de 2027).</li>
+          <li><strong>Plazo incierto</strong>: el hecho ocurrirá pero no se sabe cuándo (muerte de una persona).</li>
+          <li><strong>Plazo expreso</strong>: pactado o fijado expresamente.</li>
+          <li><strong>Plazo tácito</strong> (art. 887): resulta implícitamente de la naturaleza del acto. Ej: tiempo necesario para transportar la mercadería.</li>
+          <li><strong>Plazo indeterminado</strong> (art. 887): el juez fija el plazo a pedido de parte.</li>
+        </ul>
+        <br>
+        <strong>Beneficio del plazo</strong> (art. 351): en principio se presume establecido en beneficio del deudor — puede cumplir antes; el acreedor no puede exigir antes. Salvo que sea en beneficio del acreedor (depósito bancario a plazo fijo) o de ambas partes (contrato de obra). <strong>Caducidad del plazo</strong> (art. 353): el deudor pierde el beneficio del plazo y la obligación se vuelve exigible de inmediato si: a) cae en insolvencia y no da garantías suficientes; b) en las obligaciones con garantía real, si el bien perece o se deteriora. <strong>Plazo tácito y plazo indeterminado</strong> (art. 887). <strong>Cómputo del plazo</strong>: remisión al art. 6 CCyCN (véase Unidad 2).
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📅 Ejemplo real — Caducidad del plazo</div>
+        <div class="ex-txt">Un banco otorga un préstamo hipotecario a 20 años. El deudor cae en concurso preventivo al año 3. El banco aplica el art. 353 CCyCN (caducidad del plazo): toda la deuda se vuelve exigible de inmediato, no solo las cuotas atrasadas. El banco puede verificar el capital total en el concurso, no solo las cuotas impagas. Esta es la función económica del plazo: dar certeza al acreedor.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 350</span><span class="ltag">Art. 351</span><span class="ltag">Art. 352</span><span class="ltag">Art. 353</span><span class="ltag">Art. 887</span><span class="ltag">Art. 6 CCyCN</span></div>
+    </div></div>
+  </div>
+
+  <!-- 14.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">14.3</div>
+      <div class="acc-title">El Cargo — Concepto, Efectos e Incumplimiento</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 354 CCyCN</strong>: "El cargo es una obligación accesoria impuesta al adquirente de un derecho." Se diferencia de la condición: el cargo no suspende ni resuelve el derecho principal; es una obligación que debe cumplirse pero cuyo incumplimiento (por regla) no genera la pérdida del derecho adquirido.
+        <br><br>
+        <strong>Caracteres</strong>: a) Accesorio (depende de un acto principal gratuito: donación, herencia). b) Obligación (el beneficiario está compelido a cumplirlo). c) No condicional (el incumplimiento no extingue automáticamente el derecho). d) Excepcional: si el cargo fue condición esencial del acto, su incumplimiento puede resolverlo (art. 356).
+        <br><br>
+        <strong>Tiempo de cumplimiento</strong> (art. 355): si no se fija plazo, el juez lo determina. <strong>Incumplimiento del cargo</strong> (art. 356): los interesados pueden exigir su cumplimiento judicialmente; si el cumplimiento es imposible, el adquirente conserva el derecho pero debe el valor del cargo. Si el cargo era condición esencial → el donante puede revocar la donación (art. 1562). <strong>Transmisibilidad</strong> (art. 357): el cargo se transmite a los sucesores universales del gravado, salvo que sea intuitu personae.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏛 Ejemplo real</div>
+        <div class="ex-txt">Un empresario dona su colección de arte al Museo Nacional con el cargo de exhibirla siempre al público de forma gratuita (art. 354 CCyCN). El museo acepta la donación. Si el museo decide cobrar entrada para ver la colección → incumple el cargo. Los herederos del donante pueden exigir judicialmente la gratuidad. Si el cargo era condición esencial (sin eso el donante no habría donado) → pueden pedir la revocación de la donación (art. 1562) y la restitución de las obras.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 354</span><span class="ltag">Art. 355</span><span class="ltag">Art. 356</span><span class="ltag">Art. 357</span><span class="ltag">Art. 1562</span></div>
+    </div></div>
+  </div>
+
+  <!-- 14.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">14.4</div>
+      <div class="acc-title">Representación — Concepto, Clases y Efectos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Concepto</strong> (art. 358 CCyCN): "Los actos jurídicos entre vivos pueden ser celebrados por medio de representante, excepto los que deben ser otorgados personalmente por el interesado. La representación es voluntaria cuando resulta de un acto jurídico, es necesaria cuando resulta de la ley o del estatuto, y es orgánica cuando resulta del estatuto de una persona jurídica."
+        <br><br>
+        <strong>Clases de representación</strong>:
+        <ul>
+          <li><strong>Voluntaria</strong> (arts. 362 ss.): el representado la confiere por un acto jurídico (mandato o poder). Ej: el cliente que otorga poder a su abogado para representarlo en juicio.</li>
+          <li><strong>Legal o necesaria</strong> (arts. 100-101 CCyCN): la ley la impone para proteger al incapaz. Ej: los padres son representantes legales de sus hijos menores (art. 101 inc. b).</li>
+          <li><strong>Orgánica</strong>: la que ejerce el órgano de administración de una persona jurídica. Ej: el presidente del directorio de una SA representa a la sociedad por mandato del estatuto.</li>
+        </ul>
+        <br>
+        <strong>Efectos de la representación</strong> (art. 359): los actos celebrados por el representante en nombre del representado y dentro de los límites del poder, obligan directamente al representado como si los hubiera celebrado él mismo. El representante no queda personalmente obligado.
+        <br><br>
+        <strong>Representación sin poder o exceso de poder</strong> (art. 366): el acto es inoponible al representado, salvo ratificación (art. 369). La ratificación tiene efecto retroactivo (art. 370). <strong>Responsabilidad del representante sin poder</strong> (art. 367 in fine).
+        <br><br>
+        <strong>Poder</strong> (arts. 362-368): el instrumento que documenta la representación voluntaria. <strong>Capacidad para ser representante</strong> (art. 364). <strong>Sustitución del poder</strong> (art. 377). <strong>Poder irrevocable</strong> (art. 380): en interés del representante o de un tercero, para actos determinados y por plazo cierto — es irrevocable.
+        <br><br>
+        <strong>Vicios del acto de apoderamiento</strong> (art. 363). <strong>Conflicto de intereses</strong> (art. 372): el representante no puede actuar en nombre del representado cuando tenga interés contrario. <strong>Acto consigo mismo</strong> (art. 368): el representante no puede contratar consigo mismo salvo autorización del representado. <strong>Extinción de la representación</strong> (art. 380): causales — cumplimiento del acto, plazo, revocación, renuncia, muerte o incapacidad del representante o representado.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📋 Ejemplo real — Exceso de poder</div>
+        <div class="ex-txt">Pedro otorga un poder a Juan para "vender su auto Volkswagen Gol patente ABC 123 en hasta $8.000.000". Juan vende el auto en $6.000.000 y además compromete a Pedro a vender su moto (que no estaba en el poder). La venta del auto es válida (dentro del poder). La venta de la moto es inoponible a Pedro (art. 366 CCyCN: exceso de poder) — salvo que Pedro la ratifique posteriormente (art. 369). Si Pedro no la ratifica, Juan responde personalmente por los daños al comprador de buena fe de la moto.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 358</span><span class="ltag">Art. 359</span><span class="ltag">Art. 362</span><span class="ltag">Art. 363</span><span class="ltag">Art. 364</span><span class="ltag">Art. 366</span><span class="ltag">Art. 367</span><span class="ltag">Art. 368</span><span class="ltag">Art. 369</span><span class="ltag">Art. 370</span><span class="ltag">Art. 372</span><span class="ltag">Art. 377</span><span class="ltag">Art. 380</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel14 -->
+
+<!-- ═══════════════════════════════════════
+     PANEL 15 — UNIDAD 15: TRANSMISIÓN DE DERECHOS — SUCESIÓN ENTRE VIVOS Y MORTIS CAUSA
+═══════════════════════════════════════ -->
+<div class="panel" id="panel15">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">15</div>
+      <div class="ub-title">Transmisión de Derechos — Sucesión entre Vivos y Mortis Causa</div>
+      <div class="ub-sub">Transmisión · Sucesión · Cesión de Derechos · Herencia · Adquisición y Pérdida de Derechos</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo III</span>
+        <span class="utag">Arts. 398–400 CCyCN</span>
+        <span class="utag">Arts. 2277–2285 CCyCN</span>
+        <span class="utag">Arts. 1614–1631 CCyCN</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1554224155-1696413565d3?w=400&q=80" alt="Transmisión y Herencia">
+  </div>
+
+  <!-- 15.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">15.1</div>
+      <div class="acc-title">Transmisión de Derechos — Concepto y Reglas Generales</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 398 CCyCN</strong>: "Todos los derechos son transmisibles excepto estipulación válida de las partes o que ello resulte de una prohibición legal o que importe trasgresión a la buena fe, a la moral o a las buenas costumbres."
+        <br><br>
+        La <strong>transmisión de derechos</strong> es el traspaso de un derecho de una persona (transmitente) a otra (adquirente). La transmisión puede ser:
+        <ul>
+          <li><strong>Entre vivos</strong> (<em>inter vivos</em>): se produce en vida de ambas partes. Ej: compraventa, donación, cesión de créditos, permuta.</li>
+          <li><strong>Por causa de muerte</strong> (<em>mortis causa</em>): se produce como consecuencia del fallecimiento del transmitente. Ej: herencia ab intestato, legado testamentario.</li>
+        </ul>
+        <br>
+        <strong>Principio "nemo plus iuris"</strong> (art. 399 CCyCN): "Nadie puede transmitir a otro un derecho mejor o más extenso que el que tiene." El adquirente no puede recibir más de lo que tenía el transmitente. Corolario: si el transmitente tenía un dominio revocable, el adquirente recibe un dominio revocable.
+        <br><br>
+        <strong>Excepciones al nemo plus iuris</strong> (art. 392): el tercero de buena fe y a título oneroso que adquiere un derecho de quien aparece como titular (aunque no lo sea en realidad) queda protegido — la apariencia jurídica lo ampara (fe pública registral).
+        <br><br>
+        <strong>Derechos intransmisibles</strong> (art. 398): los derechos personalísimos (nombre, estado, honor), los derechos de familia puros (patria potestad, alimentos futuros — art. 539), los derechos laborales indemnizatorios devengados (algunos), y los que la ley declare intransmisibles.
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Nemo plus iuris — ejemplo</div>
+          <div class="ib-text">El vendedor tiene un dominio sujeto a condición resolutoria (si no termina de construir, pierde el terreno). Vende a un tercero. Ese tercero recibe el mismo dominio condicional: si se cumple la condición, el tercero también lo pierde (art. 399 CCyCN). No puede recibir más derechos de los que tenía el transmitente.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Sucesión universal vs. particular</div>
+          <div class="ib-text"><strong>Universal</strong>: el adquirente recibe todo el patrimonio o una parte alícuota (heredero). <strong>Particular</strong>: el adquirente recibe un bien determinado (legatario, comprador, cesionario). El heredero continúa la persona jurídica del causante; el legatario no.</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">📜 Ejemplo real</div>
+        <div class="ex-txt">María fallece y deja como herederos a sus tres hijos (sucesión universal — heredan la totalidad del patrimonio en partes iguales, art. 2278 CCyCN) y lega su colección de libros a la Biblioteca Nacional (sucesión particular — el legado recae en un bien determinado, art. 2319). Los herederos son continuadores de la persona jurídica de María (responden por sus deudas con el activo heredado); el legatario solo recibe los libros.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 398</span><span class="ltag">Art. 399</span><span class="ltag">Art. 392</span><span class="ltag">Art. 539</span><span class="ltag">Art. 2278</span><span class="ltag">Art. 2319</span></div>
+    </div></div>
+  </div>
+
+  <!-- 15.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">15.2</div>
+      <div class="acc-title">Cesión de Derechos entre Vivos — Cesión de Créditos, Deudas y Posición Contractual</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Cesión de derechos</strong> (arts. 1614-1631 CCyCN): hay cesión de derechos cuando una parte (cedente) transmite a otra (cesionario) el derecho que tiene contra un tercero (deudor cedido).
+        <br><br>
+        <strong>Caracteres</strong>: consensual, no formal (salvo excepciones), no requiere el consentimiento del deudor cedido (pero sí notificación para que sea oponible). <strong>Derechos que no pueden cederse</strong> (art. 1616): los derechos inherentes a la persona, los pactados como incedibles, y los prohibidos por la ley (ej: cuota de alimentos futuros — art. 539).
+        <br><br>
+        <strong>Efectos de la cesión</strong> (art. 1619): entre cedente y cesionario desde la celebración; frente al deudor cedido y terceros, desde la notificación o aceptación (art. 1620). <strong>Garantía de evicción</strong> (art. 1628): el cedente garantiza la existencia y legitimidad del crédito cedido al momento de la cesión (no garantiza la solvencia del deudor, salvo pacto expreso).
+        <br><br>
+        <strong>Cesión de deuda</strong> (arts. 1632-1635): el deudor puede ceder su deuda a un tercero, pero para que el acreedor quede liberado necesita consentir (art. 1633). Sin consentimiento del acreedor, hay delegación imperfecta: el deudor originario no queda liberado. <strong>Cesión de posición contractual</strong> (arts. 1636-1640): una parte transmite íntegramente su posición en un contrato bilateral (todos sus derechos y obligaciones) a un tercero, con consentimiento de la contraparte.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏦 Ejemplo real — Securitización</div>
+        <div class="ex-txt">Un banco tiene 10.000 hipotecas a cobrar. Las <strong>cede</strong> a un fideicomiso financiero, que emite títulos valores (bonos) que vende al público. Esto es la <strong>titulización o securitización</strong> de activos: el banco transforma créditos ilíquidos en efectivo. Los deudores hipotecarios son notificados de la cesión (art. 1620 CCyCN) y deben pagar al fideicomiso, no al banco. El banco garantiza que las hipotecas existen y son legítimas (art. 1628) pero no que los deudores pagarán.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 1614</span><span class="ltag">Art. 1616</span><span class="ltag">Art. 1619</span><span class="ltag">Art. 1620</span><span class="ltag">Art. 1628</span><span class="ltag">Art. 1632</span><span class="ltag">Art. 1633</span><span class="ltag">Art. 1636</span></div>
+    </div></div>
+  </div>
+
+  <!-- 15.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">15.3</div>
+      <div class="acc-title">Adquisición y Pérdida de Derechos Reales — Modos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Adquisición de derechos reales</strong> (art. 1892 CCyCN): requiere dos elementos: a) <em>título suficiente</em> (el acto jurídico que justifica la transmisión: escritura de compraventa, escritura de donación) y b) <em>modo suficiente</em> (la tradición — entrega de la cosa — para muebles no registrables; la inscripción registral para inmuebles y registrables).
+        <br><br>
+        <strong>Título y modo</strong>: el solo título no basta para adquirir el derecho real; se necesita también el modo. Ej: la escritura de compraventa de un inmueble es el título; la inscripción en el RPI es el modo (hace oponible a terceros). La tradición posesoria es el modo para muebles (art. 1924).
+        <br><br>
+        <strong>Adquisición legal de derechos reales</strong> (art. 1894): la ley puede atribuir directamente un derecho real sin título ni modo (ej: la usucapión — prescripción adquisitiva — al vencimiento del plazo el poseedor adquiere el dominio por disposición legal, art. 1898).
+        <br><br>
+        <strong>Adquisición derivada</strong> (del transmitente, con límite del nemo plus iuris) y <strong>adquisición originaria</strong> (sin transmisión de un anterior titular: ocupación, accesión, prescripción adquisitiva). <strong>Pérdida de los derechos reales</strong> (art. 1907): por destrucción de la cosa, abandono, consolidación, prescripción extintiva, vencimiento del plazo o condición resolutoria.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏘 Ejemplo real — Prescripción adquisitiva</div>
+        <div class="ex-txt">Una familia ocupa durante 22 años un terreno abandonado, lo cercó, construyó, pagó impuestos y lo trató como propio. Inicia la acción de <strong>usucapión larga</strong> (art. 1899 CCyCN: 20 años de posesión pacífica, pública, continua e ininterrumpida). El juez declara adquirido el dominio. El Estado registra el nuevo titular. La familia adquirió un derecho real de modo <em>originario</em>: no hubo transmisión de un anterior dueño — la ley atribuyó el dominio directamente por el transcurso del tiempo.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 1892</span><span class="ltag">Art. 1894</span><span class="ltag">Art. 1898</span><span class="ltag">Art. 1899</span><span class="ltag">Art. 1907</span><span class="ltag">Art. 1924</span></div>
+    </div></div>
+  </div>
+
+  <!-- 15.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">15.4</div>
+      <div class="acc-title">Sucesión Mortis Causa — Herencia, Apertura y Transmisión</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Apertura de la sucesión</strong> (art. 2277 CCyCN): la sucesión se abre por la muerte real o la presunción de fallecimiento del causante (art. 2277). En ese momento y lugar se determina quiénes son los herederos y qué ley aplica.
+        <br><br>
+        <strong>Transmisión de la herencia</strong> (art. 2280): desde la muerte del causante, los herederos tienen todos los derechos y obligaciones del causante de manera indivisa, con excepción de los derechos y obligaciones que no son transmisibles por causa de muerte (los intuitu personae). Los herederos <em>continúan la persona del causante</em>.
+        <br><br>
+        <strong>Aceptación y renuncia de la herencia</strong> (arts. 2286-2301): la herencia puede aceptarse (pura y simple: el heredero responde con su propio patrimonio por las deudas del causante) o con <em>beneficio de inventario</em> — en el CCyCN, la aceptación siempre es con beneficio de inventario (art. 2317): el heredero solo responde por las deudas del causante hasta el valor de los bienes heredados.
+        <br><br>
+        <strong>Indivisión hereditaria</strong> (arts. 2323-2334): desde la muerte hasta la partición, los herederos son condóminos de la herencia. <strong>Partición</strong> (arts. 2363 ss.): acto por el cual se pone fin a la indivisión, adjudicándose a cada heredero su parte concreta. <strong>Legados</strong> (art. 2319): disposición testamentaria de bienes determinados. <strong>Herederos forzosos o legitimarios</strong> (art. 2444): descendientes, ascendientes y cónyuge tienen una porción legítima que no puede ser afectada por el testador.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚖ Ejemplo real — Beneficio de inventario</div>
+        <div class="ex-txt">Carlos fallece dejando $100.000 en el banco y deudas por $500.000. Sus tres hijos heredan. Con el sistema del CCyCN (art. 2317 — beneficio de inventario automático), los hijos solo responden con los $100.000 heredados, no con su patrimonio personal. En el viejo Código, si aceptaban simplemente, respondían con todo su patrimonio personal. La reforma de 2015 protegió a los herederos de las deudas del causante que superen el activo heredado.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 2277</span><span class="ltag">Art. 2280</span><span class="ltag">Art. 2286</span><span class="ltag">Art. 2317</span><span class="ltag">Art. 2319</span><span class="ltag">Art. 2323</span><span class="ltag">Art. 2363</span><span class="ltag">Art. 2444</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel15 -->
+
+<div class="panel" id="panel16">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">16</div>
+      <div class="ub-title">Ejercicio y Protección de los Derechos — Prescripción y Caducidad</div>
+      <div class="ub-sub">Prescripción Liberatoria · Prescripción Adquisitiva · Caducidad · Tutela Jurisdiccional · Medidas Cautelares</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo IV</span>
+        <span class="utag">Arts. 2532–2572 CCyCN</span>
+        <span class="utag">Arts. 2565–2572 CCyCN</span>
+        <span class="utag">Arts. 195–232 CPCCN</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&q=80" alt="Prescripción y Justicia">
+  </div>
+
+  <!-- 16.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">16.1</div>
+      <div class="acc-title">Prescripción — Concepto, Fundamento y Clases</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        La <strong>prescripción</strong> es el instituto jurídico por el cual el transcurso del tiempo, unido a la inacción del titular del derecho o a la posesión de otro, produce efectos jurídicos relevantes.
+        <br><br>
+        <strong>Fundamento</strong>: la seguridad jurídica (consolidar situaciones de hecho consolidadas por el tiempo), la presunción de abandono del derecho por inacción, y la necesidad de certeza en las relaciones jurídicas.
+        <br><br>
+        <strong>Clases de prescripción</strong>:
+        <ul>
+          <li><strong>Prescripción liberatoria o extintiva</strong> (arts. 2532-2564 CCyCN): el transcurso del tiempo extingue la <em>acción</em> para reclamar un derecho (no el derecho en sí mismo, que subsiste como obligación natural). El deudor adquiere una excepción que puede oponer al acreedor que reclama tardíamente.</li>
+          <li><strong>Prescripción adquisitiva o usucapión</strong> (arts. 1897-1905 CCyCN): el transcurso del tiempo, unido a la posesión, hace adquirir un derecho real al poseedor. Remisión a la Unidad 15.</li>
+        </ul>
+        <br>
+        <strong>Carácter de orden público relativo</strong> (art. 2533): las normas sobre prescripción son indisponibles para las partes — no pueden acortarse ni alargarse convencionalmente. Excepción: la <em>renuncia</em> a la prescripción ya ganada (art. 2535).
+        <br><br>
+        <strong>Ámbito de aplicación</strong> (art. 2532): el CCyCN rige la prescripción de las acciones en las relaciones y situaciones jurídicas privadas. Las prescripciones del derecho público (tributario, administrativo) se rigen por sus propias normas.
+        <br><br>
+        <strong>Prescripción e intereses de incapaces</strong>: la prescripción no corre contra los incapaces sin representante (art. 2550 — dispensa de la prescripción por imposibilidad de hecho). <strong>Legislación aplicable</strong> (art. 2537): si el plazo de prescripción se modifica por nueva ley, rige el nuevo plazo desde la vigencia de la nueva ley, salvo que el plazo anterior venza antes.
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Prescripción liberatoria — efecto</div>
+          <div class="ib-text">El acreedor pierde la <strong>acción</strong> (no puede demandar válidamente), pero el derecho subsiste como <strong>obligación natural</strong>: si el deudor paga voluntariamente una deuda prescripta, no puede repetir lo pagado (art. 728 CCyCN). El deudor puede renunciar a la prescripción ganada pagando.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Diferencia prescripción / caducidad</div>
+          <div class="ib-text">La <strong>prescripción</strong> puede suspenderse e interrumpirse; opera sobre la acción; el juez no puede declararla de oficio (art. 2552 — debe oponerse). La <strong>caducidad</strong> es fatal, no se suspende ni interrumpe; opera sobre el derecho mismo; puede declararse de oficio; no admite renuncia.</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⏳ Ejemplo real</div>
+        <div class="ex-txt">En 2020 un banco otorgó un préstamo personal a Juan. Juan no pagó ninguna cuota. En 2026 el banco le inicia juicio. Juan opone prescripción: el plazo general es 5 años (art. 2560 CCyCN). Desde el vencimiento de la primera cuota (2020) a la demanda (2026) ya pasaron 6 años → la acción está prescripta (si no hubo interrupción). Juan puede oponerla como defensa. El banco pierde la acción pero el derecho de Juan a pagar voluntariamente subsiste.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 2532</span><span class="ltag">Art. 2533</span><span class="ltag">Art. 2535</span><span class="ltag">Art. 2537</span><span class="ltag">Art. 2550</span><span class="ltag">Art. 2552</span><span class="ltag">Art. 2560</span><span class="ltag">Art. 728</span></div>
+    </div></div>
+  </div>
+
+  <!-- 16.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">16.2</div>
+      <div class="acc-title">Cómputo del Plazo — Inicio, Suspensión e Interrupción</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Inicio del cómputo</strong> (art. 2554): el plazo de prescripción comienza el día en que la prestación es exigible. Reglas especiales:
+        <ul>
+          <li>Acción de daños: desde que el damnificado conoció o pudo conocer el daño y al responsable (art. 2561, 2° párr. — prescripción subjetiva).</li>
+          <li>Acciones reales: desde que el titular es privado de la posesión.</li>
+          <li>Acciones de nulidad: desde que cesó la incapacidad (art. 2563 inc. a).</li>
+          <li>Acciones de simulación entre partes: desde que una de ellas pretende desconocer el acto real (art. 2563 inc. b).</li>
+        </ul>
+        <br>
+        <strong>Suspensión de la prescripción</strong> (arts. 2539-2543): la suspensión detiene el curso del plazo; cuando cesa la causal, el plazo se reanuda aprovechando el tiempo ya transcurrido. Causales:
+        <ul>
+          <li>Entre cónyuges y convivientes (art. 2543 inc. a).</li>
+          <li>Entre las personas jurídicas y sus administradores (inc. b).</li>
+          <li>A favor de los incapaces y personas con capacidad restringida sin representante (inc. c).</li>
+          <li>Cuando el acreedor no puede accionar por una razón de fuerza mayor (art. 2550).</li>
+          <li>La mediación obligatoria (art. 2542): desde la notificación de la mediación y hasta 20 días después de su finalización.</li>
+          <li>La interpelación fehaciente (art. 2541): suspende hasta 6 meses o el vencimiento del plazo, lo que ocurra primero.</li>
+        </ul>
+        <br>
+        <strong>Interrupción de la prescripción</strong> (arts. 2544-2549): la interrupción borra el tiempo ya transcurrido y el plazo comienza a correr de nuevo desde cero. Causales:
+        <ul>
+          <li>Reconocimiento del derecho por el deudor (art. 2545): expreso o tácito (pago parcial, pedido de plazo, solicitud de quita).</li>
+          <li>Petición judicial del acreedor (art. 2546): desde la presentación de la demanda, aunque sea ante juez incompetente. El efecto dura mientras dura el proceso.</li>
+          <li>Solicitud de arbitraje (art. 2548).</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚖ Ejemplo real — Interrupción por reconocimiento</div>
+        <div class="ex-txt">María le debe $500.000 a Pedro desde enero 2021. En diciembre 2025 (a 4 meses de que prescriba — plazo de 5 años), María le envía un WhatsApp diciendo: "Sé que te debo la plata, en enero te pago." Ese mensaje es un <strong>reconocimiento tácito de la deuda</strong> (art. 2545 CCyCN): <em>interrumpe</em> la prescripción. El plazo de 5 años comienza a correr de cero desde diciembre 2025. Pedro ahora tiene hasta diciembre 2030 para demandar.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 2539</span><span class="ltag">Art. 2541</span><span class="ltag">Art. 2542</span><span class="ltag">Art. 2543</span><span class="ltag">Art. 2544</span><span class="ltag">Art. 2545</span><span class="ltag">Art. 2546</span><span class="ltag">Art. 2548</span><span class="ltag">Art. 2550</span><span class="ltag">Art. 2554</span></div>
+    </div></div>
+  </div>
+
+  <!-- 16.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">16.3</div>
+      <div class="acc-title">Plazos de Prescripción — General y Especiales</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Plazo genérico</strong> (art. 2560): 5 años, para todo lo que no tenga un plazo especial.
+        <br><br>
+        <strong>Plazos especiales</strong>:
+        <ul>
+          <li><strong>10 años</strong> (art. 2561): daños derivados de agresiones sexuales infligidas a personas incapaces; acciones civiles derivadas de delitos de lesa humanidad.</li>
+          <li><strong>3 años</strong> (art. 2561, 2° párr.): acción por daños derivados de la responsabilidad civil extracontractual y contractual. También: acción por cobro de honorarios profesionales; por cobro de derechos reales constituidos a término; etcétera.</li>
+          <li><strong>2 años</strong> (art. 2562): acción por nulidad relativa y revisión de actos jurídicos; acción de reducción de donaciones; acción revocatoria; acción de responsabilidad civil contra directores de personas jurídicas; reclamo de daño por accidentes y lesiones del consumidor.</li>
+          <li><strong>1 año</strong> (art. 2564): acción para reclamar las diferencias de cantidad en la entrega de cosas inmuebles y para vicios redhibitorios de cosas muebles; acción de cobro de hospedaje; acción del comitente contra el rematador; acción contra el constructor por ruina de obra (en obras menores).</li>
+          <li><strong>6 meses</strong>: acciones posesorias (art. 2564 inc. e — acción de despojo y de mantener la posesión: 1 año; complementar con arts. 2237-2242).</li>
+        </ul>
+        <br>
+        <strong>Prescripción en el derecho del consumidor</strong>: 3 años (art. 50 Ley 24.240, modificado). <strong>Prescripción laboral</strong>: 2 años desde el cese de la relación laboral (art. 256 LCT). <strong>Prescripción tributaria</strong>: 5 años para contribuyentes inscriptos, 10 años para no inscriptos (art. 56 Ley 11.683).
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Plazo 3 años — Daños (art. 2561)</div>
+          <div class="ib-text">Accidente de tránsito el 1/3/2023. La víctima tiene 3 años para demandar los daños (art. 2561 CCyCN): hasta el 1/3/2026. Si hay mediación obligatoria previa, el plazo se suspende desde la notificación de la mediación (art. 2542). Importante: el plazo corre desde que la víctima conoció el daño y al responsable.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Prescripción laboral — 2 años</div>
+          <div class="ib-text">Un trabajador es despedido el 1/6/2024. Tiene hasta el 1/6/2026 para demandar la indemnización laboral (art. 256 LCT). Si inicia el SECLO (servicio de conciliación laboral obligatoria), la prescripción se suspende durante el procedimiento + 20 días.</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🚗 Ejemplo real — Prescripción de daños</div>
+        <div class="ex-txt">En un accidente de tránsito en marzo 2023 en Rosario, la víctima sufrió lesiones graves. No supo quién era el culpable hasta julio 2023 (cuando la policía identificó el vehículo). El plazo de 3 años (art. 2561 CCyCN) empieza a correr desde <strong>julio 2023</strong> (cuando conoció al responsable), no desde el accidente. La víctima tiene hasta julio 2026 para demandar.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 2560</span><span class="ltag">Art. 2561</span><span class="ltag">Art. 2562</span><span class="ltag">Art. 2563</span><span class="ltag">Art. 2564</span><span class="ltag">Art. 50 Ley 24.240</span><span class="ltag">Art. 256 LCT</span><span class="ltag">Art. 56 Ley 11.683</span></div>
+    </div></div>
+  </div>
+
+  <!-- 16.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">16.4</div>
+      <div class="acc-title">Caducidad — Concepto, Caracteres y Diferencias con la Prescripción</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 2566 CCyCN</strong>: "La caducidad extingue el derecho no ejercido." A diferencia de la prescripción, la caducidad opera directamente sobre el <em>derecho</em>, no sobre la acción.
+        <br><br>
+        <strong>Caracteres de la caducidad</strong>:
+        <ul>
+          <li><strong>Fatal</strong>: el vencimiento del plazo extingue el derecho automáticamente, sin necesidad de declaración judicial.</li>
+          <li><strong>No susceptible de suspensión ni interrupción</strong> (art. 2567): salvo disposición expresa en contrario. Excepción importante: no corre contra los incapaces sin representante (art. 2568).</li>
+          <li><strong>Puede declararse de oficio</strong> (art. 2572): el juez puede declararla aunque no la oponga ninguna parte.</li>
+          <li><strong>No admite renuncia</strong>: a diferencia de la prescripción ganada.</li>
+          <li><strong>Puede ser convencional o legal</strong> (art. 2566, 2° párr.): las partes pueden establecer plazos de caducidad, siempre que no sean contrarios al orden público.</li>
+        </ul>
+        <br>
+        <strong>Plazos de caducidad en el CCyCN</strong>: acción de impugnación de la filiación por el padre (art. 590: 1 año desde la inscripción del nacimiento); acción de reclamo de herencia (discutida); opción de compra en el leasing (art. 1247); garantía por vicios ocultos (arts. 1054-1058); plazo para optar en el seguro de daños (Ley 17.418).
+        <br><br>
+        <strong>Efectos de la caducidad</strong> (art. 2569): producida la caducidad, el derecho queda extinguido. Si el plazo de caducidad es convencional, una parte puede renunciarlo en beneficio de la otra, pero no antes de que venza. <strong>Nulidad de la cláusula de caducidad</strong> (art. 2571): es nula si hace excesivamente difícil el ejercicio del derecho.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚠ Ejemplo real — Caducidad en seguros</div>
+        <div class="ex-txt">Una aseguradora incluye en su póliza una cláusula de <strong>caducidad</strong>: "El asegurado pierde el derecho a la indemnización si no denuncia el siniestro dentro de los 3 días." Un propietario sufre un robo el viernes a la noche y denuncia el lunes (4 días). La aseguradora rechaza el siniestro invocando caducidad. Los tribunales argentinos han cuestionado estas cláusulas cuando el plazo es irrazonablemente corto o cuando las circunstancias del caso justifican la demora (art. 2571 CCyCN: nulidad de cláusulas que hagan excesivamente difícil el ejercicio del derecho).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 2565</span><span class="ltag">Art. 2566</span><span class="ltag">Art. 2567</span><span class="ltag">Art. 2568</span><span class="ltag">Art. 2569</span><span class="ltag">Art. 2571</span><span class="ltag">Art. 2572</span><span class="ltag">Art. 590</span></div>
+    </div></div>
+  </div>
+
+  <!-- 16.5 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">16.5</div>
+      <div class="acc-title">Tutela Jurisdiccional de los Derechos — Medidas Cautelares y Tutela Anticipada</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Tutela jurisdiccional</strong>: el derecho fundamental de acceder a la justicia y obtener una resolución efectiva que proteja los derechos. Consagrado en el art. 18 CN (garantía del debido proceso) y en la CADH (art. 8 — garantías judiciales; art. 25 — protección judicial).
+        <br><br>
+        <strong>Medidas cautelares</strong> (arts. 195-232 CPCCN): instrumentos procesales que aseguran la eficacia de la sentencia futura, evitando que el paso del tiempo o las maniobras del demandado tornen ilusoria la condena. Requisitos generales: a) <em>verosimilitud del derecho</em> (<em>fumus boni iuris</em>): apariencia de que el derecho existe; b) <em>peligro en la demora</em> (<em>periculum in mora</em>): riesgo de que sin la cautelar el derecho se frustre; c) en algunos casos, contracautela (garantía para responder por los daños si la cautelar es mal pedida).
+        <br><br>
+        <strong>Tipos principales de medidas cautelares</strong>:
+        <ul>
+          <li><strong>Embargo preventivo</strong> (art. 209 CPCCN): afecta un bien del deudor al resultado del juicio; impide su disposición libre.</li>
+          <li><strong>Inhibición general de bienes</strong> (art. 228 CPCCN): impide al deudor vender o gravar sus inmuebles y registrables cuando no se conocen bienes concretos.</li>
+          <li><strong>Anotación de litis</strong> (art. 229 CPCCN): anota en el registro que existe un litigio sobre ese bien; hace oponible la sentencia a los futuros adquirentes.</li>
+          <li><strong>Prohibición de innovar</strong> (art. 230 CPCCN): impide modificar una situación de hecho o de derecho existente. Ej: prohibir demoler un inmueble objeto de disputa.</li>
+          <li><strong>Medida innovativa</strong> (art. 232 CPCCN): ordena modificar una situación de hecho o de derecho cuando la inacción causa un perjuicio inminente e irreparable. Ej: ordenar la internación de urgencia de un menor.</li>
+          <li><strong>Intervención judicial</strong> (art. 222 CPCCN): administrador o veedor designado por el juez en un patrimonio.</li>
+        </ul>
+        <br>
+        <strong>Tutela anticipada o anticipatoria</strong>: medida que satisface anticipadamente la pretensión del actor cuando la urgencia es extrema y el derecho es manifiesto. Admitida pretorianamente por la CSJN y consagrada en distintos ordenamientos. <strong>Tutela inhibitoria</strong> (art. 1711 CCyCN): acción preventiva para cesar una actividad que causa o amenaza causar un daño. La tutela preventiva puede pedirse antes de que el daño se produzca.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚡ Ejemplo real — Medida innovativa</div>
+        <div class="ex-txt">Una persona trans necesita con urgencia hormonas para su tratamiento de afirmación de género. La obra social le niega la cobertura. Su abogada pide una <strong>medida innovativa</strong> (art. 232 CPCCN): el juez ordena a la obra social proveer los medicamentos de manera inmediata, <em>antes de resolver el fondo</em> del litigio. En 2025, en Argentina se dictaron numerosas medidas de este tipo: la urgencia + el derecho a la salud (art. 42 CN + Ley 26.743) justifican la tutela anticipatoria.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 18 CN</span><span class="ltag">Art. 8 CADH</span><span class="ltag">Art. 25 CADH</span><span class="ltag">Art. 1711 CCyCN</span><span class="ltag">Arts. 195–232 CPCCN</span><span class="ltag">Art. 209 CPCCN</span><span class="ltag">Art. 228–232 CPCCN</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel16 -->
+
+<!-- ═══════════════════════════════════════
+     PANEL 17 — UNIDAD 17: RESPONSABILIDAD CIVIL — ELEMENTOS, DAÑO Y FUNCIONES
+═══════════════════════════════════════ -->
+<div class="panel" id="panel17">
+<div class="panel-wrap">
+  <div class="unit-banner rv">
+    <div class="ub-left">
+      <div class="ub-num">17</div>
+      <div class="ub-title">Responsabilidad Civil — Elementos, Daño y Funciones</div>
+      <div class="ub-sub">Antijuridicidad · Daño · Causalidad · Factor de Atribución · Funciones · Daños Resarcibles</div>
+      <div class="ub-tags">
+        <span class="utag">Módulo IV</span>
+        <span class="utag">Arts. 1708–1780 CCyCN</span>
+        <span class="utag">Art. 1737 CCyCN</span>
+        <span class="utag">Art. 1716 CCyCN</span>
+      </div>
+    </div>
+    <img class="ub-img" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&q=80" alt="Responsabilidad Civil">
+  </div>
+
+  <!-- 17.1 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">17.1</div>
+      <div class="acc-title">Responsabilidad Civil — Concepto, Funciones y Sistema del CCyCN</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Art. 1708 CCyCN</strong>: "Las disposiciones de este Título son aplicables a la prevención del daño y a su reparación."
+        <br><br>
+        La responsabilidad civil es la <strong>obligación de resarcir el daño causado a otro</strong> o de prevenir daños futuros. El CCyCN de 2015 introdujo una innovación fundamental: la responsabilidad civil cumple <strong>tres funciones</strong>, no solo una:
+        <ul>
+          <li><strong>Función preventiva</strong> (art. 1710): toda persona tiene el deber de evitar causar daño, y de adoptar las medidas razonables para evitar que el daño se produzca o para mitigarlo. La acción preventiva (art. 1711) puede ejercerse antes del daño.</li>
+          <li><strong>Función resarcitoria o indemnizatoria</strong> (arts. 1716 ss.): cuando el daño ya ocurrió, nace la obligación de repararlo íntegramente (principio de reparación plena, art. 1740).</li>
+          <li><strong>Función punitiva</strong> (arts. 1714-1715): el daño punitivo (multa civil) en el derecho del consumidor; la sanción pecuniaria disuasiva en el CCyCN (polémica sobre su incorporación).</li>
+        </ul>
+        <br>
+        <strong>Unificación de la responsabilidad civil</strong>: el CCyCN unificó la responsabilidad contractual (por incumplimiento de una obligación preexistente) y la extracontractual (por un hecho ilícito sin relación previa). Ahora se rigen por los mismos principios, con algunas diferencias en los plazos de prescripción y en ciertos efectos.
+        <br><br>
+        <strong>Deber de no dañar</strong> (<em>alterum non laedere</em>): principio general consagrado en el art. 19 CN ("Las acciones privadas de los hombres...") y reafirmado por el CCyCN (art. 1716). Este deber general es la fuente de la responsabilidad civil extracontractual.
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Función preventiva — novedad 2015</div>
+          <div class="ib-text">Antes del CCyCN, la responsabilidad civil solo operaba <em>después</em> del daño. Hoy, si una fábrica contamina un río y hay riesgo de daño futuro, los vecinos pueden pedir medidas preventivas (art. 1711) <em>antes</em> de que el daño ocurra, sin necesidad de esperar a ser perjudicados. Es la "tutela preventiva" del art. 1712.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Responsabilidad contractual vs. extracontractual</div>
+          <div class="ib-text">Si el médico opera mal a su paciente, hay responsabilidad <strong>contractual</strong> (había un contrato de asistencia médica). Si atropella a un peatón con su auto, hay responsabilidad <strong>extracontractual</strong> (no había relación previa). El CCyCN unificó el régimen pero mantiene algunas diferencias: la contractual puede ser objetiva por el incumplimiento en sí.</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">⚖ Ejemplo real — Función preventiva</div>
+        <div class="ex-txt">Vecinos de una zona residencial detectan que una empresa está almacenando productos químicos peligrosos de forma irregular. Antes de que haya una explosión, interponen una <strong>acción preventiva</strong> (art. 1711 CCyCN + art. 43 CN — amparo ambiental). El juez ordena a la empresa corregir el almacenamiento en 48 horas bajo apercibimiento de clausura. Se previno el daño antes de que ocurriera.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 1708</span><span class="ltag">Art. 1710</span><span class="ltag">Art. 1711</span><span class="ltag">Art. 1712</span><span class="ltag">Art. 1714</span><span class="ltag">Art. 1715</span><span class="ltag">Art. 1716</span><span class="ltag">Art. 19 CN</span></div>
+    </div></div>
+  </div>
+
+  <!-- 17.2 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">17.2</div>
+      <div class="acc-title">Presupuestos de la Responsabilidad Civil — Los Cuatro Elementos</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        Para que nazca la obligación de reparar deben concurrir <strong>cuatro presupuestos</strong>:
+        <br><br>
+        <strong>1. Antijuridicidad</strong> (art. 1717): toda acción u omisión que causa un daño es antijurídica salvo que esté justificada. <strong>Causas de justificación</strong> (art. 1718): el ejercicio regular de un derecho, la legítima defensa, el estado de necesidad. El consentimiento del damnificado (art. 1720). <strong>Relevancia del daño causado en estado de necesidad</strong> (art. 1718 inc. c): quien causa daño para evitar un mal mayor no tiene obligación de resarcir, pero puede cargarse una indemnización equitativa. Unificación de la ilicitud: en el CCyCN, la antijuridicidad es objetiva — no interesa si el agente sabía que actuaba mal; basta que la conducta sea contraria al ordenamiento.
+        <br><br>
+        <strong>2. El Daño resarcible</strong> (arts. 1737-1748): es el elemento central. <strong>Art. 1737</strong>: "Hay daño cuando se lesiona un derecho o un interés no reprobado por el ordenamiento jurídico, que tenga por objeto la persona, el patrimonio, o un derecho de incidencia colectiva." Requisitos del daño resarcible (art. 1739): a) cierto (no eventual ni hipotético); b) personal (el reclamante debe ser el perjudicado directo o indirecto); c) subsistente (no haber sido ya resarcido). <strong>Daño patrimonial</strong>: afecta el patrimonio económico. <strong>Daño extrapatrimonial o moral</strong> (art. 1738): afecta la espiritualidad, los afectos, el proyecto de vida. <strong>Categorías del daño patrimonial</strong>: <em>daño emergente</em> (pérdida efectivamente sufrida), <em>lucro cesante</em> (ganancia dejada de percibir), <em>pérdida de la chance</em> (probabilidad cierta de obtener una ganancia o de evitar una pérdida).
+        <br><br>
+        <strong>3. Relación de causalidad</strong> (arts. 1726-1736): debe existir una relación de causalidad adecuada entre la conducta del responsable y el daño sufrido. <strong>Teoría de la causalidad adecuada</strong> (art. 1726): es causa adecuada la que, conforme al curso normal y ordinario de las cosas, era apta para producir ese resultado. <strong>Causalidad en la responsabilidad por omisión</strong> (art. 1749): la omisión tiene relación causal con el daño cuando el omitente tenía el deber de actuar. <strong>Causas excluyentes de la relación causal</strong> (art. 1730-1734): el caso fortuito (hecho imprevisible o inevitable — exime totalmente), el hecho de la víctima (exime total o parcialmente), el hecho de un tercero por quien no se debe responder.
+        <br><br>
+        <strong>4. Factor de atribución</strong> (arts. 1721-1725): el fundamento por el cual la ley imputa la obligación de reparar a una persona determinada.
+        <ul>
+          <li><strong>Subjetivos</strong>: requieren culpa o dolo del responsable. <em>Culpa</em> (art. 1724): omisión de la diligencia debida según la naturaleza de la obligación y las circunstancias de las personas, el tiempo y el lugar. Grados: negligencia, imprudencia, impericia. <em>Dolo</em>: producción intencional del daño.</li>
+          <li><strong>Objetivos</strong> (art. 1722): la responsabilidad se imputa con independencia de la culpa del responsable. Principales factores objetivos: riesgo creado (art. 1757 — quien crea un riesgo especial por la actividad o por las cosas que utiliza, responde por el daño causado aunque no haya culpa), garantía (el comitente garantiza que su dependiente no dañará, art. 1753), equidad (art. 1742 — cuando no hay otro factor aplicable).</li>
+        </ul>
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="ib-label">Daño moral — art. 1741</div>
+          <div class="ib-text">El daño moral es la afectación a la espiritualidad, los afectos, la paz interior. Se indemniza en dinero aunque sea inconmensurable: el juez fija un monto que sirva de satisfacción a la víctima. <strong>Legitimados</strong> (art. 1741): la víctima directa; si fallece, los herederos forzosos. No se transmite a herederos si la víctima sobrevive y no inició la acción.</div>
+        </div>
+        <div class="info-box">
+          <div class="ib-label">Pérdida de la chance — ejemplo</div>
+          <div class="ib-text">Un abogado presenta una demanda fuera de plazo (prescripta). El cliente pierde el juicio. El cliente reclama al abogado por <strong>pérdida de la chance</strong>: no se sabe si habría ganado, pero había una probabilidad cierta de hacerlo. El juez indemniza esa probabilidad ponderada (ej: si tenía 70% de chances de ganar $1M, el daño es $700.000).</div>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🚗 Ejemplo real — Responsabilidad objetiva por riesgo</div>
+        <div class="ex-txt">Un camión de una empresa de transportes pierde su carga en la autopista y aplasta otro auto. El conductor del camión no tuvo culpa (la carga estaba mal estibada por el cargador). Sin embargo, la empresa de transportes responde <strong>objetivamente</strong> por el riesgo creado (art. 1757 CCyCN): usar un camión pesado en la autopista crea un riesgo especial. No puede eximirse probando que fue diligente — solo puede eximirse probando causa ajena (hecho del tercero cargador o de la propia víctima).</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 1717</span><span class="ltag">Art. 1718</span><span class="ltag">Art. 1720</span><span class="ltag">Art. 1721</span><span class="ltag">Art. 1722</span><span class="ltag">Art. 1724</span><span class="ltag">Art. 1726</span><span class="ltag">Art. 1730</span><span class="ltag">Art. 1737</span><span class="ltag">Art. 1738</span><span class="ltag">Art. 1739</span><span class="ltag">Art. 1741</span><span class="ltag">Art. 1749</span><span class="ltag">Art. 1757</span></div>
+    </div></div>
+  </div>
+
+  <!-- 17.3 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">17.3</div>
+      <div class="acc-title">Reparación del Daño — Principio de Reparación Plena e Indemnización</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Principio de reparación plena o integral</strong> (art. 1740 CCyCN): la reparación del daño debe ser plena. Consiste en la <em>restitución de la situación del damnificado al estado anterior al hecho dañoso</em>, sea por el pago en dinero o en especie.
+        <br><br>
+        <strong>Formas de reparación</strong>:
+        <ul>
+          <li><strong>En especie o in natura</strong>: reposición de la cosa dañada, reparación del bien, publicación de la sentencia para reparar el daño al honor. Es la forma preferida por el CCyCN.</li>
+          <li><strong>En dinero</strong>: equivalente económico del daño sufrido. Es la más frecuente en la práctica.</li>
+        </ul>
+        <br>
+        <strong>Rubros indemnizables</strong>:
+        <ul>
+          <li><strong>Daño emergente</strong>: gastos médicos, de reparación, de internación, honorarios ya pagados.</li>
+          <li><strong>Lucro cesante</strong>: salarios dejados de percibir durante la incapacidad, ganancias del negocio que no pudo seguir funcionando.</li>
+          <li><strong>Pérdida de la chance</strong>: probabilidad cierta de obtener una ganancia o evitar una pérdida.</li>
+          <li><strong>Daño moral o extrapatrimonial</strong> (art. 1741): dolor, sufrimiento, pérdida del goce de la vida.</li>
+          <li><strong>Daño a la persona</strong>: daño a la integridad física, psíquica y social; incluye el daño estético.</li>
+          <li><strong>Daño al proyecto de vida</strong>: cuando el daño afecta el plan vital de la persona (ej: lesión que impide ejercer la profesión elegida).</li>
+        </ul>
+        <br>
+        <strong>Atenuación de la responsabilidad</strong> (art. 1742): el juez puede reducir equitativamente la indemnización si el responsable es una persona física y si el monto pleno produciría una consecuencia desproporcionada. También cuando hay concurrencia de culpas (art. 1729 — culpa de la víctima: reduce proporcionalmente la indemnización).
+        <br><br>
+        <strong>Daños punitivos en el derecho del consumidor</strong> (art. 52 bis Ley 24.240 — multa civil): cuando el proveedor actúa con grave menosprecio por los derechos del consumidor, el juez puede imponer una sanción pecuniaria disuasiva adicional a la indemnización ordinaria. <strong>Intereses</strong>: desde el momento del daño o del incumplimiento, tasa activa bancaria o la que fije el tribunal (arts. 767-769 CCyCN).
+        <br><br>
+        <strong>Responsabilidades especiales</strong>:
+        <ul>
+          <li><strong>Responsabilidad del Estado</strong> (Ley 26.944): se rige por el derecho público; el CCyCN se aplica supletoriamente.</li>
+          <li><strong>Responsabilidad por el hecho de dependientes</strong> (art. 1753): el principal responde por el daño de sus dependientes en ejercicio de sus funciones.</li>
+          <li><strong>Responsabilidad por productos elaborados</strong>: defecto de fabricación → responsabilidad objetiva del fabricante.</li>
+          <li><strong>Responsabilidad médica</strong>: subjetiva (arts. 1724-1725); contractual con el paciente; el médico responde por culpa, no garantiza el resultado (obligación de medios, no de resultado).</li>
+          <li><strong>Responsabilidad por daño ambiental</strong> (art. 41 CN + Ley 25.675): objetiva; solidaria entre los coautores; el daño debe ser resarcido o recompuesto en especie (recomposición ambiental).</li>
+        </ul>
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">💼 Ejemplo real — Reparación plena</div>
+        <div class="ex-txt">Una empresa farmacéutica vendió un medicamento con defecto de fabricación que causó daño hepático a 500 personas. Cada víctima puede reclamar: <strong>daño emergente</strong> (gastos médicos pagados), <strong>lucro cesante</strong> (sueldos perdidos durante la internación), <strong>daño moral</strong> (dolor y sufrimiento), <strong>daño a la salud</strong> (secuelas permanentes) y <strong>pérdida de la chance</strong> (si las secuelas reducen su expectativa de vida laboral). La farmacéutica responde objetivamente (art. 1757 CCyCN + art. 40 Ley 24.240 — responsabilidad objetiva del fabricante). En 2026, los tribunales argentinos también aplican <strong>daños punitivos</strong> (art. 52 bis Ley 24.240) si se prueba que la empresa conocía el defecto y ocultó la información.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 1740</span><span class="ltag">Art. 1741</span><span class="ltag">Art. 1742</span><span class="ltag">Art. 1729</span><span class="ltag">Art. 1753</span><span class="ltag">Art. 767</span><span class="ltag">Art. 769</span><span class="ltag">Art. 52 bis Ley 24.240</span><span class="ltag">Art. 40 Ley 24.240</span><span class="ltag">Ley 26.944</span><span class="ltag">Ley 25.675</span></div>
+    </div></div>
+  </div>
+
+  <!-- 17.4 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">17.4</div>
+      <div class="acc-title">Responsabilidades Especiales — Supuestos Complejos del CCyCN</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Responsabilidad del principal por el hecho del dependiente</strong> (art. 1753): objetiva; el principal no puede eximirse probando que eligió bien al dependiente o que le dio instrucciones correctas. Solo se exime probando que el dependiente actuó fuera del ámbito de sus funciones y por su propia iniciativa personal.
+        <br><br>
+        <strong>Responsabilidad de los padres por los hijos menores</strong> (art. 1754): los padres responden solidariamente por el daño causado por sus hijos que viven con ellos. Factor de atribución: objetivo (garantía). Se eximen si no tienen a su cargo la guarda en el momento del hecho (art. 1755).
+        <br><br>
+        <strong>Responsabilidad de los establecimientos educativos</strong> (art. 1767): las escuelas responden por los daños causados o sufridos por sus alumnos menores cuando están bajo su cuidado. Factor: objetivo. El Estado responde por los establecimientos educativos estatales.
+        <br><br>
+        <strong>Responsabilidad por actividades riesgosas y cosas viciosas</strong> (art. 1757): quien realiza una actividad riesgosa o peligrosa, o es dueño o guardián de una cosa viciosa, responde objetivamente. Solo se exime por causa ajena (hecho del tercero, de la víctima o caso fortuito — que debe ser ajeno a la actividad o cosa riesgosa).
+        <br><br>
+        <strong>Responsabilidad colectiva y anónima</strong> (arts. 1760-1762): cuando el daño proviene de un grupo y no puede identificarse quién concretamente lo causó (ej: un disparo desde una multitud). El grupo responde solidariamente. <strong>Actividades peligrosas de un grupo</strong> (art. 1762): todos los integrantes del grupo responden solidariamente.
+        <br><br>
+        <strong>Responsabilidad por daños causados por animales</strong> (art. 1759): el dueño o guardián del animal responde objetivamente. Solo se exime por caso fortuito o hecho de tercero.
+        <br><br>
+        <strong>Responsabilidad del Estado y sus funcionarios</strong>: el Estado responde por la actividad ilegítima (falta de servicio) y por la legítima (sacrificio especial). Ley 26.944 — no se aplica directamente el CCyCN sino la ley de responsabilidad del Estado.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🏫 Ejemplo real — Responsabilidad de establecimientos educativos</div>
+        <div class="ex-txt">Durante el recreo en un colegio privado, un alumno de 12 años empuja a otro que cae y se fractura el brazo. El colegio responde objetivamente (art. 1767 CCyCN): en el momento del daño, el alumno estaba bajo su cuidado. Los padres del colegio también responden si el hijo vivía con ellos y la guarda era compartida (art. 1754). La víctima puede demandar al colegio, a la aseguradora del colegio y a los padres del agresor — todos responden solidariamente.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 1753</span><span class="ltag">Art. 1754</span><span class="ltag">Art. 1755</span><span class="ltag">Art. 1757</span><span class="ltag">Art. 1759</span><span class="ltag">Art. 1760</span><span class="ltag">Art. 1762</span><span class="ltag">Art. 1767</span><span class="ltag">Ley 26.944</span></div>
+    </div></div>
+  </div>
+
+  <!-- 17.5 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">17.5</div>
+      <div class="acc-title">Daño Ambiental — Régimen Especial y Responsabilidad Colectiva</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        <strong>Daño ambiental colectivo</strong> (art. 41 CN + Ley 25.675 — Ley General del Ambiente): toda alteración relevante que modifique negativamente el ambiente, sus recursos, el equilibrio de los ecosistemas o los bienes o valores colectivos. Es un daño de incidencia colectiva (art. 14 inc. b CCyCN).
+        <br><br>
+        <strong>Características especiales</strong>:
+        <ul>
+          <li><strong>Responsabilidad objetiva</strong>: el contaminador responde sin necesidad de probar su culpa.</li>
+          <li><strong>Solidaridad</strong> (art. 31 Ley 25.675): si hay varios responsables, responden solidariamente.</li>
+          <li><strong>Recomposición in natura</strong>: la reparación preferida es la recomposición ambiental (restituir el ambiente al estado anterior), no la indemnización dineraria.</li>
+          <li><strong>Fondo de Compensación Ambiental</strong> (art. 34 Ley 25.675): para financiar recomposiciones cuando el responsable es insolvente.</li>
+          <li><strong>Legitimación amplia</strong>: cualquier habitante, las organizaciones no gubernamentales ambientalistas, el Defensor del Pueblo y el Estado pueden accionar (art. 30 Ley 25.675).</li>
+          <li><strong>Presupuestos mínimos</strong> (art. 41 CN, 2° párr.): la Nación establece presupuestos mínimos de protección; las provincias pueden complementarlos pero no reducirlos.</li>
+        </ul>
+        <br>
+        <strong>Principios del derecho ambiental</strong> (art. 4 Ley 25.675): prevención, precaución (cuando hay incertidumbre científica sobre el daño, no puede invocarse para demorar medidas), equidad intergeneracional, progresividad, responsabilidad, subsidiariedad, sustentabilidad, solidaridad, cooperación. <strong>Evaluación de impacto ambiental</strong> (art. 11 Ley 25.675): obligatoria para toda obra o actividad que pueda generar efectos negativos sobre el ambiente.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🌊 Ejemplo real — Riachuelo (CSJN, 2008)</div>
+        <div class="ex-txt">El caso <strong>"Mendoza, Beatriz c/ Estado Nacional"</strong> (CSJN, 2008) es el mayor proceso ambiental argentino. La Corte ordenó: 1) al Estado nacional, provincial y a la CABA elaborar un plan de saneamiento; 2) a las empresas contaminantes del Riachuelo cesar y reparar los daños; 3) creó la ACUMAR (Autoridad de Cuenca Matanza-Riachuelo) para ejecutar el plan. En 2026, el proceso continúa con control judicial periódico — el daño ambiental colectivo requiere soluciones estructurales, no solo indemnizaciones individuales.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 41 CN</span><span class="ltag">Art. 14 inc. b CCyCN</span><span class="ltag">Ley 25.675</span><span class="ltag">Art. 30 Ley 25.675</span><span class="ltag">Art. 31 Ley 25.675</span><span class="ltag">Art. 34 Ley 25.675</span></div>
+    </div></div>
+  </div>
+
+  <!-- 17.6 -->
+  <div class="topic-acc rv">
+    <div class="acc-hdr" onclick="toggleAcc(this.parentElement)">
+      <div class="acc-num">17.6</div>
+      <div class="acc-title">Síntesis Final — El Derecho Civil como Sistema Integrado</div>
+      <button class="acc-toggle">+</button>
+    </div>
+    <div class="acc-body"><div class="acc-inner">
+      <div class="tc-body">
+        El Programa de <strong>Teoría de la Relación Jurídica y Derecho de la Persona</strong> recorre los pilares fundamentales del Derecho Civil argentino, construyendo un sistema coherente e integrado:
+        <br><br>
+        <ul>
+          <li><strong>Módulo I — Los fundamentos</strong>: el Derecho como fenómeno normativo, axiológico y dikelógico; sus fuentes y su interpretación. El tiempo y el espacio como variables que afectan la eficacia de la ley.</li>
+          <li><strong>Módulo II — Los sujetos</strong>: la persona humana y la persona jurídica como protagonistas de las relaciones jurídicas. Sus derechos fundamentales, su capacidad, sus atributos y los mecanismos de protección.</li>
+          <li><strong>Módulo III — El objeto y la causa</strong>: los bienes como objeto de los derechos; los hechos y actos jurídicos como fuentes de relaciones. La voluntad y sus vicios. La nulidad como sanción.</li>
+          <li><strong>Módulo IV — La dinámica de los derechos</strong>: cómo se transmiten, cómo se pierden, cómo se protegen (tutela jurisdiccional, prescripción, caducidad) y cómo se repara el daño causado.</li>
+        </ul>
+        <br>
+        <strong>El hilo conductor</strong> de todo el programa es la <em>constitucionalización del Derecho Privado</em>: el CCyCN de 2015 no es solo un código técnico, es un instrumento que pone a la persona humana — su dignidad, autonomía y derechos fundamentales — en el centro de todas las relaciones jurídicas.
+        <br><br>
+        <div class="highlight">
+          "Los jueces deben resolver los asuntos que sean sometidos a su jurisdicción mediante una decisión razonablemente fundada." — Art. 3 CCyCN
+        </div>
+        <br>
+        Esta norma sintetiza el espíritu del CCyCN: el Derecho al servicio de las personas, con racionalidad, fundamentación y justicia.
+      </div>
+      <div class="ex">
+        <div class="ex-lbl">🌟 Reflexión final — Argentina 2026</div>
+        <div class="ex-txt">En 2026, el Derecho Civil argentino enfrenta nuevos desafíos que el CCyCN de 2015 no pudo prever en toda su dimensión: la responsabilidad civil por daños causados por inteligencia artificial, la personalidad jurídica de los ecosistemas (ríos, bosques), los derechos de las futuras generaciones en materia ambiental, la regulación de los contratos digitales y las criptomonedas, y la protección de datos biométricos. Pero el sistema que construimos en estas 17 unidades — con sus principios de buena fe, dignidad humana, reparación plena y tutela efectiva — provee las herramientas para responder a esos desafíos, aunque los casos sean nuevos.</div>
+      </div>
+      <div class="ltags"><span class="ltag">Art. 3 CCyCN</span><span class="ltag">Art. 1 CCyCN</span><span class="ltag">Art. 2 CCyCN</span><span class="ltag">Art. 51 CCyCN</span><span class="ltag">Art. 1740 CCyCN</span><span class="ltag">Ley 26.994</span></div>
+    </div></div>
+  </div>
+
+</div><!-- /panel-wrap -->
+</div><!-- /panel17 -->
+</div>
+<footer>
+  <div class="ft-logo">Teor&iacute;a de la Relaci&oacute;n Jur&iacute;dica y Derecho de la Persona</div>
+  <div class="ft-bar"></div>
+  <div class="ft-links">
+    <a href="https://www.infojus.gob.ar" target="_blank">InfoJus</a>
+    <a href="https://www.csjn.gov.ar" target="_blank">CSJN</a>
+    <a href="https://www.argentina.gob.ar/justicia" target="_blank">Min. Justicia</a>
+    <a href="https://www.corteidh.or.cr" target="_blank">Corte IDH</a>
+    <a href="https://www.ohchr.org/es" target="_blank">ACNUDH</a>
+  </div>
+  <div class="ft-copy">Programa de Estudio &middot; <strong style="color:var(--g1)">C&aacute;tedra &ldquo;B&rdquo;</strong> &middot; Unidades 10&ndash;17</div>
+  <div class="ft-bar"></div>
+  <div class="ft-copy"><strong style="color:var(--g1)">@ReinarhiN</strong> &mdash; Todos los derechos reservados &middot; 2026</div>
+  <div class="ft-micro">C&oacute;digo Civil y Comercial de la Naci&oacute;n &middot; Ley 26.994 &middot; Rep&uacute;blica Argentina &middot; Actualizado 2026</div>
+</footer>
+<script>
+'use strict';
+const dot=document.getElementById('cdot');
+const ring=document.getElementById('cring');
+const pts=document.getElementById('pts');
+const pgbar=document.getElementById('pgbar');
+const srch=document.getElementById('srch');
+const srclear=document.getElementById('srclear');
+const srchInfo=document.getElementById('srch-info');
+const tabs=document.querySelectorAll('.tab-btn');
+const topPills=document.querySelectorAll('.tb-pill');
+const unitLinks=document.querySelectorAll('.unit-link');
+const panels=document.querySelectorAll('.panel');
+let particleCount=22;
+for(let i=0;i<particleCount;i++){
+  const p=document.createElement('div');
+  p.className='p';
+  p.style.width=`${Math.random()*8+4}px`;
+  p.style.height=p.style.width;
+  p.style.left=`${Math.random()*100}%`;
+  p.style.animationDuration=`${10+Math.random()*14}s`;
+  p.style.animationDelay=`${-Math.random()*18}s`;
+  p.style.opacity=Math.random()*.3;
+  pts.appendChild(p);
+}
+document.addEventListener('mousemove',function(e){
+  dot.style.left=e.clientX+'px';
+  dot.style.top=e.clientY+'px';
+  ring.style.left=e.clientX+'px';
+  ring.style.top=e.clientY+'px';
+});
+document.addEventListener('mousedown',()=>{dot.style.width='12px';dot.style.height='12px';});
+document.addEventListener('mouseup',()=>{dot.style.width='8px';dot.style.height='8px';});
+[...document.querySelectorAll('a,button,.topic-acc,.acc-hdr,.acc-toggle,.tb-pill,.tab-btn,.unit-link,.srch-clear,.ft-links a')].forEach(el=>{
+  el.addEventListener('mouseenter',()=>document.body.classList.add('on-link'));
+  el.addEventListener('mouseleave',()=>document.body.classList.remove('on-link'));
+});
+window.addEventListener('scroll',()=>{
+  const total=document.documentElement.scrollHeight-window.innerHeight;
+  pgbar.style.width=total?`${window.scrollY/total*100}%`:'0%';
+  document.getElementById('topbar').classList.toggle('solid',window.scrollY>50);
+},{passive:true});
+function resetPanels(){
+  panels.forEach(panel=>{panel.style.display=panel.classList.contains('active')?'block':'none';});
+}
+function switchTab(n){
+  tabs.forEach(tab=>tab.classList.toggle('active',tab.id==='tab'+n));
+  topPills.forEach(pill=>pill.classList.toggle('cur',pill.id==='tbp'+n));
+  unitLinks.forEach(link=>link.classList.toggle('active',link.id==='ulp'+n));
+  panels.forEach(panel=>panel.classList.remove('active'));
+  const target=document.getElementById('panel'+n);
+  if(target){
+    target.classList.add('active');
+  }
+  if(srch.value.trim()){
+    doSearch(srch.value);
+  } else {
+    resetPanels();
+    if(target){
+      target.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  }
+}
+function toggleAcc(el){el.classList.toggle('open');}
+function clearSearch(){
+  srch.value='';
+  srclear.classList.remove('show');
+  srchInfo.textContent='';
+  resetPanels();
+}
+function doSearch(query){
+  const q=query.trim().toLowerCase();
+  srclear.classList.toggle('show',!!q);
+  let total=0;
+  panels.forEach(panel=>{
+    let panelMatch=false;
+    const topics=panel.querySelectorAll('.topic-acc');
+    topics.forEach(topic=>{
+      const text=topic.textContent.toLowerCase();
+      const match=!q||text.includes(q);
+      topic.style.display=match?'block':'none';
+      if(match){
+        topic.classList.add('open');
+        panelMatch=true;
+        total++;
+      } else {
+        topic.classList.remove('open');
+      }
+    });
+    panel.style.display=panelMatch?'block':'none';
+  });
+  if(!q){
+    srchInfo.textContent='';
+    resetPanels();
+    return;
+  }
+  srchInfo.textContent=total?`${total} resultado${total===1?'':'s'} encontrado${total===1?'':'s'}`:'No se encontraron temas con esa búsqueda';
+}
+const observers=document.querySelectorAll('.rv:not(.in)');
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach((entry,i)=>{
+    if(entry.isIntersecting){
+      setTimeout(()=>{entry.target.classList.add('in')},i*65);
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:.07});
+observers.forEach(el=>observer.observe(el));
+document.addEventListener('keydown',function(event){
+  if(event.key==='Escape'){
+    clearSearch();
+    srch.blur();
+  }
+});
+resetPanels();
+</script>
+</body>
+</html>
